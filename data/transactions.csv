@@ -1,0 +1,1001 @@
+transaction_id,user_id,timestamp,amount,merchant,category,country,risk_score,is_flagged,velocity_last_hour,flags,device_fingerprint,ip_address,card_present,billing_match
+TX-0001,USR-0057,2025-04-27T08:00:00,195.65,Apple Store,digital,US,0.2084,False,3,[],DEV-3266,131.252.46.24,True,True
+TX-0002,USR-0153,2025-04-27T17:00:00,284.21,Shell Gas,fuel,US,0.2793,False,4,[],DEV-2040,99.195.239.128,True,True
+TX-0003,USR-0197,2025-04-26T13:00:00,307.73,Amazon,e-commerce,US,0.0489,False,3,[],DEV-6573,29.150.222.80,True,True
+TX-0004,USR-0129,2025-04-26T19:00:00,429.45,Amazon,e-commerce,US,0.3078,False,3,[],DEV-3927,130.54.152.101,True,True
+TX-0005,USR-0154,2025-04-27T15:00:00,344.32,Unknown Vendor,unknown,US,0.1934,False,1,[],DEV-6310,126.9.57.185,True,True
+TX-0006,USR-0022,2025-04-27T05:00:00,30.78,CVS Pharmacy,pharmacy,US,0.3085,False,1,[],DEV-8962,209.35.64.65,True,True
+TX-0007,USR-0103,2025-04-26T06:00:00,9037.58,OverseaShop,crypto,UA,0.7646,True,11,"[""mismatched_billing"", ""card_not_present"", ""unusual_location"", ""velocity_spike""]",DEV-7118,113.231.61.126,False,False
+TX-0008,USR-0182,2025-04-26T11:00:00,107.4,LocalMart,retail,US,0.0849,False,1,[],DEV-1964,59.34.16.169,True,True
+TX-0009,USR-0139,2025-04-27T20:00:00,110.91,LocalMart,retail,US,0.2375,False,2,[],DEV-3167,186.242.124.242,True,True
+TX-0010,USR-0109,2025-04-26T22:00:00,46.97,CVS Pharmacy,pharmacy,US,0.2341,False,3,[],DEV-7735,120.27.50.31,True,True
+TX-0011,USR-0049,2025-04-26T23:00:00,361.26,Unknown Vendor,unknown,US,0.0472,False,2,[],DEV-9786,115.71.216.93,True,True
+TX-0012,USR-0141,2025-04-27T07:00:00,116.16,OverseaShop,international,US,0.3239,False,4,[],DEV-2604,13.7.47.121,True,True
+TX-0013,USR-0016,2025-04-27T14:00:00,221.11,CryptoExchange,crypto,US,0.0827,False,4,[],DEV-3697,98.1.199.135,True,True
+TX-0014,USR-0040,2025-04-26T19:00:00,193.24,Best Buy,electronics,US,0.3355,False,4,[],DEV-4111,76.111.29.31,True,True
+TX-0015,USR-0015,2025-04-26T01:00:00,30.44,Unknown Vendor,unknown,US,0.2086,False,2,[],DEV-9320,21.95.35.34,True,True
+TX-0016,USR-0149,2025-04-26T05:00:00,184.68,CVS Pharmacy,pharmacy,US,0.3301,False,2,[],DEV-1651,159.41.214.161,True,True
+TX-0017,USR-0102,2025-04-27T08:00:00,303.03,CVS Pharmacy,pharmacy,US,0.1168,False,3,[],DEV-3144,172.153.234.161,True,True
+TX-0018,USR-0019,2025-04-27T20:00:00,208.94,Amazon,e-commerce,US,0.3495,False,1,[],DEV-9808,55.135.67.178,True,True
+TX-0019,USR-0157,2025-04-27T20:00:00,169.44,CVS Pharmacy,pharmacy,US,0.0636,False,3,[],DEV-9666,3.153.53.68,True,True
+TX-0020,USR-0070,2025-04-27T08:00:00,400.92,Walmart,grocery,US,0.2624,False,2,[],DEV-5616,155.107.175.104,True,True
+TX-0021,USR-0024,2025-04-26T05:00:00,229.91,Best Buy,electronics,US,0.0954,False,1,[],DEV-7939,213.141.22.1,True,True
+TX-0022,USR-0142,2025-04-27T03:00:00,288.52,Shell Gas,fuel,US,0.0991,False,4,[],DEV-8007,144.4.57.38,True,True
+TX-0023,USR-0111,2025-04-26T04:00:00,247.79,Shell Gas,fuel,US,0.2938,False,2,[],DEV-3088,11.157.186.20,True,True
+TX-0024,USR-0200,2025-04-27T02:00:00,308.52,CVS Pharmacy,pharmacy,US,0.2368,False,3,[],DEV-7658,250.79.121.83,True,True
+TX-0025,USR-0106,2025-04-27T13:00:00,16.03,CryptoExchange,crypto,US,0.2604,False,3,[],DEV-5065,69.81.55.195,True,True
+TX-0026,USR-0169,2025-04-27T22:00:00,2735.17,CryptoExchange,crypto,BR,0.9405,True,30,"[""unusual_location"", ""high_amount""]",DEV-4164,103.168.142.35,True,False
+TX-0027,USR-0008,2025-04-26T07:00:00,182.86,LocalMart,retail,US,0.3436,False,3,[],DEV-2889,225.133.91.135,True,True
+TX-0028,USR-0049,2025-04-27T22:00:00,5990.17,CryptoExchange,international,CN,0.8133,True,21,"[""new_device"", ""off_hours""]",DEV-5173,12.223.0.100,False,False
+TX-0029,USR-0185,2025-04-26T06:00:00,282.3,Unknown Vendor,unknown,US,0.2356,False,1,[],DEV-5920,130.158.209.167,True,True
+TX-0030,USR-0174,2025-04-26T23:00:00,251.71,Best Buy,electronics,US,0.0752,False,4,[],DEV-3851,158.154.207.0,True,True
+TX-0031,USR-0131,2025-04-27T05:00:00,2628.59,OverseaShop,crypto,UA,0.9322,True,19,"[""new_device"", ""card_not_present"", ""unusual_location""]",DEV-8752,204.86.43.145,False,True
+TX-0032,USR-0058,2025-04-27T03:00:00,369.2,Walmart,grocery,US,0.2654,False,3,[],DEV-4262,38.12.23.125,True,True
+TX-0033,USR-0063,2025-04-26T18:00:00,8192.72,OverseaShop,international,BR,0.7397,True,11,"[""card_not_present"", ""new_device"", ""mismatched_billing"", ""off_hours""]",DEV-3417,168.2.54.217,False,True
+TX-0034,USR-0117,2025-04-26T04:00:00,211.72,LocalMart,retail,US,0.1995,False,1,[],DEV-3184,206.237.162.226,True,True
+TX-0035,USR-0041,2025-04-26T09:00:00,194.9,LocalMart,retail,US,0.3183,False,4,[],DEV-8777,116.132.126.141,True,True
+TX-0036,USR-0183,2025-04-26T15:00:00,283.9,OverseaShop,international,US,0.1034,False,1,[],DEV-5681,61.139.171.163,True,True
+TX-0037,USR-0181,2025-04-26T14:00:00,66.58,Walmart,grocery,US,0.0886,False,2,[],DEV-4505,17.212.208.169,True,True
+TX-0038,USR-0100,2025-04-26T14:00:00,190.02,OverseaShop,international,US,0.0803,False,4,[],DEV-1320,220.194.244.3,True,True
+TX-0039,USR-0138,2025-04-27T02:00:00,340.3,Best Buy,electronics,US,0.3002,False,4,[],DEV-9947,205.112.249.112,True,True
+TX-0040,USR-0186,2025-04-27T07:00:00,221.11,CryptoExchange,crypto,US,0.1422,False,4,[],DEV-3704,216.239.65.13,True,True
+TX-0041,USR-0035,2025-04-26T23:00:00,256.15,Apple Store,digital,US,0.0192,False,4,[],DEV-8564,47.25.133.194,True,True
+TX-0042,USR-0072,2025-04-27T04:00:00,207.34,CVS Pharmacy,pharmacy,US,0.1248,False,4,[],DEV-7906,65.41.240.9,True,True
+TX-0043,USR-0167,2025-04-26T01:00:00,28.18,LocalMart,retail,US,0.3337,False,2,[],DEV-2124,200.20.15.126,True,True
+TX-0044,USR-0172,2025-04-27T12:00:00,281.49,Amazon,e-commerce,US,0.0911,False,4,[],DEV-2874,145.111.238.131,True,True
+TX-0045,USR-0102,2025-04-27T01:00:00,6071.27,Unknown Vendor,crypto,NG,0.9802,True,8,"[""high_amount"", ""velocity_spike"", ""off_hours"", ""new_device""]",DEV-4249,20.124.52.154,True,True
+TX-0046,USR-0170,2025-04-27T17:00:00,353.27,Apple Store,digital,US,0.128,False,4,[],DEV-7071,18.174.6.215,True,True
+TX-0047,USR-0167,2025-04-26T17:00:00,4571.65,OverseaShop,unknown,BR,0.8178,True,18,"[""card_not_present"", ""off_hours""]",DEV-5425,158.247.238.223,True,False
+TX-0048,USR-0063,2025-04-27T04:00:00,374.68,CVS Pharmacy,pharmacy,US,0.0395,False,4,[],DEV-8613,146.194.172.14,True,True
+TX-0049,USR-0088,2025-04-26T17:00:00,85.92,Unknown Vendor,unknown,US,0.0821,False,3,[],DEV-5581,226.141.5.97,True,True
+TX-0050,USR-0177,2025-04-27T19:00:00,325.43,CVS Pharmacy,pharmacy,US,0.1761,False,2,[],DEV-8800,166.251.229.8,True,True
+TX-0051,USR-0170,2025-04-27T19:00:00,103.61,Best Buy,electronics,US,0.2452,False,3,[],DEV-7046,122.176.217.169,True,True
+TX-0052,USR-0185,2025-04-27T02:00:00,125.56,OverseaShop,international,US,0.0955,False,1,[],DEV-4155,81.61.94.98,True,True
+TX-0053,USR-0026,2025-04-27T11:00:00,128.04,OverseaShop,international,US,0.2105,False,3,[],DEV-4180,76.116.184.91,True,True
+TX-0054,USR-0014,2025-04-27T05:00:00,320.07,Amazon,e-commerce,US,0.053,False,1,[],DEV-5786,179.64.251.52,True,True
+TX-0055,USR-0048,2025-04-28T00:00:00,131.53,Apple Store,digital,US,0.1728,False,3,[],DEV-1841,65.244.58.33,True,True
+TX-0056,USR-0039,2025-04-26T23:00:00,37.97,OverseaShop,international,US,0.224,False,1,[],DEV-3444,208.155.43.127,True,True
+TX-0057,USR-0199,2025-04-27T17:00:00,345.18,LocalMart,retail,US,0.2161,False,2,[],DEV-9561,98.230.226.152,True,True
+TX-0058,USR-0068,2025-04-26T11:00:00,3456.81,OverseaShop,unknown,UA,0.8877,True,29,"[""card_not_present"", ""unusual_location""]",DEV-2330,41.122.88.38,False,False
+TX-0059,USR-0181,2025-04-26T04:00:00,214.11,Apple Store,digital,US,0.0211,False,3,[],DEV-5632,180.232.36.119,True,True
+TX-0060,USR-0030,2025-04-27T08:00:00,299.23,Apple Store,digital,US,0.3274,False,4,[],DEV-9922,58.76.136.72,True,True
+TX-0061,USR-0113,2025-04-27T20:00:00,78.84,Amazon,e-commerce,US,0.1146,False,3,[],DEV-3037,120.155.206.139,True,True
+TX-0062,USR-0111,2025-04-26T16:00:00,224.74,LocalMart,retail,US,0.0374,False,1,[],DEV-6280,155.128.13.46,True,True
+TX-0063,USR-0148,2025-04-27T10:00:00,266.27,Apple Store,digital,US,0.0171,False,3,[],DEV-1659,196.89.240.226,True,True
+TX-0064,USR-0024,2025-04-27T07:00:00,448.64,Shell Gas,fuel,US,0.1582,False,4,[],DEV-8700,90.209.170.164,True,True
+TX-0065,USR-0074,2025-04-26T06:00:00,386.69,Walmart,grocery,US,0.1221,False,4,[],DEV-7561,209.18.232.45,True,True
+TX-0066,USR-0132,2025-04-27T04:00:00,148.86,Best Buy,electronics,US,0.3399,False,4,[],DEV-1018,169.236.211.27,True,True
+TX-0067,USR-0195,2025-04-27T12:00:00,165.99,LocalMart,retail,US,0.2672,False,4,[],DEV-1845,53.136.67.147,True,True
+TX-0068,USR-0105,2025-04-26T20:00:00,1856.41,Unknown Vendor,international,UA,0.9827,True,10,"[""off_hours"", ""high_amount"", ""mismatched_billing""]",DEV-2527,58.58.236.60,False,False
+TX-0069,USR-0121,2025-04-26T03:00:00,231.45,Best Buy,electronics,US,0.103,False,4,[],DEV-4993,117.74.196.97,True,True
+TX-0070,USR-0071,2025-04-26T10:00:00,337.1,LocalMart,retail,US,0.0564,False,1,[],DEV-7798,88.136.1.144,True,True
+TX-0071,USR-0039,2025-04-26T02:00:00,377.68,Best Buy,electronics,US,0.2072,False,4,[],DEV-8316,138.247.176.170,True,True
+TX-0072,USR-0082,2025-04-26T13:00:00,4081.73,OverseaShop,unknown,RU,0.9719,True,23,"[""unusual_location"", ""new_device"", ""high_amount""]",DEV-8749,181.195.197.77,False,False
+TX-0073,USR-0026,2025-04-26T16:00:00,152.74,Apple Store,digital,US,0.0441,False,4,[],DEV-9617,234.233.7.73,True,True
+TX-0074,USR-0173,2025-04-26T22:00:00,1451.01,CryptoExchange,international,CN,0.931,True,27,"[""card_not_present"", ""high_amount"", ""velocity_spike""]",DEV-9742,98.162.249.18,False,False
+TX-0075,USR-0026,2025-04-26T05:00:00,448.85,Best Buy,electronics,US,0.2639,False,4,[],DEV-2646,114.85.153.14,True,True
+TX-0076,USR-0111,2025-04-27T22:00:00,359.28,Unknown Vendor,unknown,US,0.1097,False,3,[],DEV-3385,63.210.92.87,True,True
+TX-0077,USR-0128,2025-04-27T13:00:00,276.22,Walmart,grocery,US,0.1401,False,2,[],DEV-3344,60.236.130.235,True,True
+TX-0078,USR-0174,2025-04-27T08:00:00,405.01,Amazon,e-commerce,US,0.1682,False,3,[],DEV-9955,41.37.226.176,True,True
+TX-0079,USR-0117,2025-04-26T11:00:00,289.33,Best Buy,electronics,US,0.1543,False,3,[],DEV-5949,51.196.247.54,True,True
+TX-0080,USR-0006,2025-04-27T09:00:00,259.51,CryptoExchange,crypto,US,0.2054,False,3,[],DEV-7484,71.4.25.254,True,True
+TX-0081,USR-0161,2025-04-27T06:00:00,6081.47,OverseaShop,crypto,RU,0.8151,True,26,"[""mismatched_billing"", ""card_not_present"", ""unusual_location"", ""high_amount""]",DEV-1645,80.225.17.186,True,False
+TX-0082,USR-0076,2025-04-27T06:00:00,7303.08,OverseaShop,crypto,RU,0.7674,True,21,"[""velocity_spike"", ""unusual_location"", ""mismatched_billing"", ""new_device""]",DEV-6549,206.58.239.38,False,True
+TX-0083,USR-0024,2025-04-26T05:00:00,435.44,CryptoExchange,crypto,US,0.2836,False,3,[],DEV-7464,4.135.63.232,True,True
+TX-0084,USR-0028,2025-04-27T01:00:00,265.13,Best Buy,electronics,US,0.2896,False,3,[],DEV-4830,121.12.167.113,True,True
+TX-0085,USR-0167,2025-04-26T07:00:00,287.75,Walmart,grocery,US,0.1679,False,3,[],DEV-7689,30.71.23.19,True,True
+TX-0086,USR-0100,2025-04-27T05:00:00,56.67,OverseaShop,international,US,0.0898,False,2,[],DEV-8432,95.214.79.212,True,True
+TX-0087,USR-0009,2025-04-26T07:00:00,375.99,Walmart,grocery,US,0.2193,False,3,[],DEV-7070,56.227.227.120,True,True
+TX-0088,USR-0016,2025-04-27T01:00:00,441.51,Walmart,grocery,US,0.1349,False,3,[],DEV-7523,71.97.62.232,True,True
+TX-0089,USR-0013,2025-04-27T19:00:00,290.56,CVS Pharmacy,pharmacy,US,0.213,False,1,[],DEV-6464,63.64.105.35,True,True
+TX-0090,USR-0139,2025-04-26T13:00:00,5901.53,CryptoExchange,unknown,RU,0.9395,True,30,"[""high_amount"", ""velocity_spike"", ""unusual_location"", ""off_hours""]",DEV-5106,205.89.56.13,False,False
+TX-0091,USR-0033,2025-04-27T09:00:00,149.08,Apple Store,digital,US,0.0692,False,1,[],DEV-7897,135.58.32.243,True,True
+TX-0092,USR-0158,2025-04-26T20:00:00,233.39,Unknown Vendor,unknown,US,0.0471,False,2,[],DEV-1710,187.154.234.15,True,True
+TX-0093,USR-0126,2025-04-27T21:00:00,382.05,OverseaShop,international,US,0.1549,False,1,[],DEV-8267,19.41.164.75,True,True
+TX-0094,USR-0098,2025-04-27T20:00:00,127.38,Shell Gas,fuel,US,0.2252,False,3,[],DEV-9692,76.232.220.50,True,True
+TX-0095,USR-0117,2025-04-26T04:00:00,8219.3,OverseaShop,unknown,UA,0.8957,True,18,"[""unusual_location"", ""new_device"", ""velocity_spike""]",DEV-7532,107.48.160.218,False,False
+TX-0096,USR-0151,2025-04-27T15:00:00,1384.06,CryptoExchange,unknown,NG,0.9446,True,28,"[""velocity_spike"", ""unusual_location"", ""off_hours"", ""high_amount""]",DEV-6400,172.62.210.181,True,True
+TX-0097,USR-0027,2025-04-26T21:00:00,435.94,Amazon,e-commerce,US,0.2141,False,3,[],DEV-9313,55.79.246.114,True,True
+TX-0098,USR-0147,2025-04-27T18:00:00,381.19,Unknown Vendor,unknown,US,0.135,False,3,[],DEV-4705,207.219.13.136,True,True
+TX-0099,USR-0090,2025-04-27T23:00:00,126.61,Shell Gas,fuel,US,0.2692,False,3,[],DEV-1100,47.73.205.35,True,True
+TX-0100,USR-0185,2025-04-27T15:00:00,1598.29,CryptoExchange,crypto,BR,0.8632,True,15,"[""velocity_spike"", ""mismatched_billing""]",DEV-6314,199.43.26.79,False,True
+TX-0101,USR-0156,2025-04-26T05:00:00,126.09,Walmart,grocery,US,0.2351,False,4,[],DEV-8242,107.139.110.58,True,True
+TX-0102,USR-0135,2025-04-27T02:00:00,54.35,CryptoExchange,crypto,US,0.2406,False,4,[],DEV-6053,12.112.202.28,True,True
+TX-0103,USR-0196,2025-04-28T00:00:00,139.13,CVS Pharmacy,pharmacy,US,0.0818,False,2,[],DEV-5186,75.167.61.3,True,True
+TX-0104,USR-0112,2025-04-26T17:00:00,2328.54,OverseaShop,international,RU,0.8227,True,26,"[""high_amount"", ""new_device"", ""mismatched_billing""]",DEV-1307,118.39.160.219,False,True
+TX-0105,USR-0063,2025-04-26T22:00:00,1802.01,Unknown Vendor,international,CN,0.7256,True,19,"[""velocity_spike"", ""high_amount"", ""new_device"", ""card_not_present""]",DEV-8138,151.205.40.202,True,True
+TX-0106,USR-0136,2025-04-27T10:00:00,351.71,Unknown Vendor,unknown,US,0.036,False,1,[],DEV-9355,50.178.179.75,True,True
+TX-0107,USR-0195,2025-04-27T09:00:00,70.17,Walmart,grocery,US,0.0771,False,2,[],DEV-2234,46.252.237.229,True,True
+TX-0108,USR-0161,2025-04-26T05:00:00,291.13,Apple Store,digital,US,0.3454,False,3,[],DEV-6179,39.225.34.240,True,True
+TX-0109,USR-0130,2025-04-26T20:00:00,359.37,Best Buy,electronics,US,0.2111,False,3,[],DEV-2215,80.236.231.19,True,True
+TX-0110,USR-0158,2025-04-27T21:00:00,375.11,Unknown Vendor,unknown,US,0.0361,False,1,[],DEV-9307,99.236.21.230,True,True
+TX-0111,USR-0016,2025-04-26T12:00:00,148.08,CVS Pharmacy,pharmacy,US,0.1717,False,2,[],DEV-8381,27.175.43.88,True,True
+TX-0112,USR-0094,2025-04-27T22:00:00,319.89,CVS Pharmacy,pharmacy,US,0.3469,False,2,[],DEV-7108,235.144.198.209,True,True
+TX-0113,USR-0017,2025-04-27T03:00:00,28.3,Apple Store,digital,US,0.2245,False,3,[],DEV-6401,25.197.145.129,True,True
+TX-0114,USR-0090,2025-04-26T02:00:00,393.61,Apple Store,digital,US,0.1233,False,2,[],DEV-6082,248.200.66.43,True,True
+TX-0115,USR-0005,2025-04-27T05:00:00,4077.11,OverseaShop,international,RU,0.9337,True,28,"[""off_hours"", ""high_amount"", ""new_device"", ""velocity_spike""]",DEV-6940,80.92.109.174,True,False
+TX-0116,USR-0130,2025-04-27T10:00:00,73.95,Shell Gas,fuel,US,0.1106,False,1,[],DEV-9843,214.19.172.67,True,True
+TX-0117,USR-0185,2025-04-26T10:00:00,73.64,CryptoExchange,crypto,US,0.0715,False,2,[],DEV-8170,12.210.186.121,True,True
+TX-0118,USR-0060,2025-04-26T20:00:00,131.79,Apple Store,digital,US,0.2645,False,4,[],DEV-9749,62.158.240.99,True,True
+TX-0119,USR-0200,2025-04-27T01:00:00,443.08,Apple Store,digital,US,0.167,False,3,[],DEV-7256,129.214.82.102,True,True
+TX-0120,USR-0096,2025-04-26T10:00:00,393.49,Shell Gas,fuel,US,0.0277,False,4,[],DEV-2680,183.63.145.42,True,True
+TX-0121,USR-0024,2025-04-27T14:00:00,204.95,Best Buy,electronics,US,0.1845,False,4,[],DEV-4637,210.230.178.13,True,True
+TX-0122,USR-0021,2025-04-26T22:00:00,181.42,Amazon,e-commerce,US,0.1371,False,4,[],DEV-7142,58.14.163.50,True,True
+TX-0123,USR-0121,2025-04-26T03:00:00,357.16,Unknown Vendor,unknown,US,0.0568,False,3,[],DEV-3273,195.240.229.2,True,True
+TX-0124,USR-0029,2025-04-27T19:00:00,118.89,Amazon,e-commerce,US,0.2939,False,4,[],DEV-5720,61.154.62.24,True,True
+TX-0125,USR-0029,2025-04-27T09:00:00,289.33,CryptoExchange,crypto,US,0.2218,False,1,[],DEV-9189,153.8.123.73,True,True
+TX-0126,USR-0048,2025-04-27T06:00:00,5.7,CryptoExchange,crypto,US,0.13,False,4,[],DEV-2402,135.184.34.10,True,True
+TX-0127,USR-0065,2025-04-27T00:00:00,24.37,OverseaShop,international,US,0.1415,False,3,[],DEV-1266,92.34.176.123,True,True
+TX-0128,USR-0179,2025-04-26T02:00:00,7512.06,Unknown Vendor,unknown,CN,0.9185,True,16,"[""velocity_spike"", ""card_not_present"", ""unusual_location"", ""new_device""]",DEV-8840,162.93.69.32,True,True
+TX-0129,USR-0081,2025-04-27T22:00:00,94.71,Best Buy,electronics,US,0.279,False,1,[],DEV-6080,132.203.242.129,True,True
+TX-0130,USR-0168,2025-04-27T22:00:00,132.32,CVS Pharmacy,pharmacy,US,0.3031,False,1,[],DEV-6438,70.63.188.223,True,True
+TX-0131,USR-0128,2025-04-26T23:00:00,403.11,OverseaShop,international,US,0.1415,False,2,[],DEV-9151,95.136.42.217,True,True
+TX-0132,USR-0083,2025-04-27T19:00:00,273.09,CryptoExchange,crypto,US,0.2896,False,3,[],DEV-2680,21.167.151.156,True,True
+TX-0133,USR-0090,2025-04-26T20:00:00,324.36,Apple Store,digital,US,0.0667,False,4,[],DEV-8325,11.180.222.140,True,True
+TX-0134,USR-0132,2025-04-26T08:00:00,38.39,Amazon,e-commerce,US,0.2268,False,3,[],DEV-3621,244.15.73.224,True,True
+TX-0135,USR-0093,2025-04-27T22:00:00,34.92,Shell Gas,fuel,US,0.2747,False,3,[],DEV-7272,244.16.78.230,True,True
+TX-0136,USR-0136,2025-04-27T01:00:00,202.55,Unknown Vendor,unknown,US,0.0361,False,2,[],DEV-7012,102.160.142.127,True,True
+TX-0137,USR-0144,2025-04-27T17:00:00,332.38,Amazon,e-commerce,US,0.1797,False,4,[],DEV-2929,68.133.228.109,True,True
+TX-0138,USR-0032,2025-04-26T09:00:00,313.82,Best Buy,electronics,US,0.3495,False,2,[],DEV-3223,219.37.231.88,True,True
+TX-0139,USR-0171,2025-04-26T03:00:00,448.78,OverseaShop,international,US,0.2856,False,3,[],DEV-6692,182.33.148.153,True,True
+TX-0140,USR-0052,2025-04-27T14:00:00,358.19,Shell Gas,fuel,US,0.183,False,1,[],DEV-3275,61.252.13.184,True,True
+TX-0141,USR-0157,2025-04-26T13:00:00,169.17,Apple Store,digital,US,0.2832,False,2,[],DEV-2412,17.158.203.245,True,True
+TX-0142,USR-0033,2025-04-26T15:00:00,347.28,CryptoExchange,crypto,US,0.2899,False,1,[],DEV-6194,165.37.230.238,True,True
+TX-0143,USR-0015,2025-04-26T05:00:00,3797.28,OverseaShop,international,UA,0.957,True,10,"[""new_device"", ""off_hours""]",DEV-3034,133.78.155.84,False,True
+TX-0144,USR-0021,2025-04-27T10:00:00,426.63,Unknown Vendor,unknown,US,0.1864,False,3,[],DEV-5105,51.140.64.155,True,True
+TX-0145,USR-0044,2025-04-26T09:00:00,46.58,LocalMart,retail,US,0.2279,False,2,[],DEV-6531,216.21.14.41,True,True
+TX-0146,USR-0159,2025-04-27T22:00:00,122.77,Apple Store,digital,US,0.0817,False,4,[],DEV-1496,128.148.154.247,True,True
+TX-0147,USR-0156,2025-04-27T09:00:00,3387.67,Unknown Vendor,crypto,NG,0.7397,True,18,"[""new_device"", ""unusual_location"", ""velocity_spike""]",DEV-3353,81.163.176.204,False,False
+TX-0148,USR-0116,2025-04-26T13:00:00,147.01,Walmart,grocery,US,0.1686,False,3,[],DEV-5061,37.49.25.148,True,True
+TX-0149,USR-0084,2025-04-27T00:00:00,191.07,Apple Store,digital,US,0.3373,False,2,[],DEV-6123,49.81.255.239,True,True
+TX-0150,USR-0130,2025-04-26T17:00:00,226.33,Best Buy,electronics,US,0.0406,False,4,[],DEV-8491,248.123.110.180,True,True
+TX-0151,USR-0074,2025-04-27T21:00:00,130.2,Amazon,e-commerce,US,0.2132,False,4,[],DEV-9793,3.55.220.68,True,True
+TX-0152,USR-0014,2025-04-27T08:00:00,344.92,Unknown Vendor,unknown,US,0.1344,False,4,[],DEV-4189,93.147.37.197,True,True
+TX-0153,USR-0033,2025-04-26T16:00:00,345.16,OverseaShop,international,US,0.1051,False,1,[],DEV-2584,101.191.173.187,True,True
+TX-0154,USR-0012,2025-04-27T15:00:00,273.1,CVS Pharmacy,pharmacy,US,0.1465,False,1,[],DEV-1637,36.170.242.233,True,True
+TX-0155,USR-0042,2025-04-27T15:00:00,402.44,Apple Store,digital,US,0.0575,False,3,[],DEV-7438,254.153.172.250,True,True
+TX-0156,USR-0085,2025-04-26T03:00:00,138.41,Apple Store,digital,US,0.2874,False,3,[],DEV-2795,251.213.157.13,True,True
+TX-0157,USR-0185,2025-04-26T10:00:00,123.16,OverseaShop,international,US,0.2329,False,2,[],DEV-1841,150.245.87.194,True,True
+TX-0158,USR-0049,2025-04-27T15:00:00,19.05,CVS Pharmacy,pharmacy,US,0.3324,False,1,[],DEV-1310,113.160.214.77,True,True
+TX-0159,USR-0189,2025-04-26T22:00:00,187.62,CVS Pharmacy,pharmacy,US,0.2735,False,4,[],DEV-2020,181.70.106.166,True,True
+TX-0160,USR-0050,2025-04-26T06:00:00,5371.65,CryptoExchange,international,RU,0.8047,True,15,"[""velocity_spike"", ""card_not_present"", ""mismatched_billing"", ""new_device""]",DEV-5038,72.152.115.152,True,True
+TX-0161,USR-0074,2025-04-26T04:00:00,146.08,OverseaShop,international,US,0.1286,False,3,[],DEV-2996,147.194.202.176,True,True
+TX-0162,USR-0089,2025-04-27T15:00:00,23.72,Best Buy,electronics,US,0.3348,False,1,[],DEV-8247,168.131.245.109,True,True
+TX-0163,USR-0036,2025-04-27T12:00:00,125.65,LocalMart,retail,US,0.2011,False,3,[],DEV-2789,158.122.124.25,True,True
+TX-0164,USR-0002,2025-04-26T06:00:00,2763.34,CryptoExchange,crypto,NG,0.7829,True,27,"[""high_amount"", ""card_not_present"", ""unusual_location""]",DEV-3587,105.243.244.102,True,False
+TX-0165,USR-0137,2025-04-27T06:00:00,409.03,Amazon,e-commerce,US,0.0404,False,2,[],DEV-1611,234.89.213.90,True,True
+TX-0166,USR-0010,2025-04-27T22:00:00,355.64,CryptoExchange,crypto,US,0.0733,False,3,[],DEV-1151,77.54.171.145,True,True
+TX-0167,USR-0085,2025-04-26T19:00:00,5361.57,OverseaShop,crypto,RU,0.9601,True,13,"[""mismatched_billing"", ""high_amount""]",DEV-3662,188.234.131.95,False,False
+TX-0168,USR-0048,2025-04-27T06:00:00,6667.29,OverseaShop,crypto,UA,0.7722,True,18,"[""velocity_spike"", ""high_amount"", ""new_device"", ""card_not_present""]",DEV-3303,123.165.127.3,False,False
+TX-0169,USR-0067,2025-04-27T07:00:00,139.37,Unknown Vendor,unknown,US,0.2558,False,1,[],DEV-6890,178.120.31.60,True,True
+TX-0170,USR-0177,2025-04-26T19:00:00,76.07,Best Buy,electronics,US,0.2433,False,3,[],DEV-2923,164.151.188.113,True,True
+TX-0171,USR-0107,2025-04-27T10:00:00,217.79,Shell Gas,fuel,US,0.1647,False,3,[],DEV-9998,234.241.111.126,True,True
+TX-0172,USR-0136,2025-04-26T05:00:00,393.55,Apple Store,digital,US,0.0378,False,4,[],DEV-6927,20.57.31.103,True,True
+TX-0173,USR-0030,2025-04-26T12:00:00,71.68,LocalMart,retail,US,0.1216,False,4,[],DEV-4365,184.250.46.228,True,True
+TX-0174,USR-0144,2025-04-27T21:00:00,63.72,OverseaShop,international,US,0.1512,False,1,[],DEV-8575,173.157.11.202,True,True
+TX-0175,USR-0109,2025-04-27T08:00:00,336.88,Amazon,e-commerce,US,0.2066,False,1,[],DEV-6644,180.32.30.35,True,True
+TX-0176,USR-0097,2025-04-26T18:00:00,3297.69,OverseaShop,international,RU,0.7686,True,25,"[""velocity_spike"", ""new_device"", ""card_not_present""]",DEV-7154,21.68.178.60,False,False
+TX-0177,USR-0194,2025-04-26T15:00:00,328.9,Shell Gas,fuel,US,0.0857,False,1,[],DEV-1372,251.152.237.217,True,True
+TX-0178,USR-0040,2025-04-26T14:00:00,371.4,CryptoExchange,crypto,US,0.0942,False,3,[],DEV-5516,49.57.16.214,True,True
+TX-0179,USR-0115,2025-04-26T09:00:00,112.1,Amazon,e-commerce,US,0.0329,False,1,[],DEV-1797,63.22.205.224,True,True
+TX-0180,USR-0036,2025-04-27T10:00:00,101.68,LocalMart,retail,US,0.3037,False,1,[],DEV-9255,255.148.119.163,True,True
+TX-0181,USR-0078,2025-04-26T12:00:00,348.78,Apple Store,digital,US,0.2883,False,2,[],DEV-3347,253.113.211.153,True,True
+TX-0182,USR-0161,2025-04-27T07:00:00,252.74,Amazon,e-commerce,US,0.2112,False,2,[],DEV-7999,143.253.24.176,True,True
+TX-0183,USR-0105,2025-04-26T07:00:00,354.68,CryptoExchange,crypto,US,0.1184,False,4,[],DEV-3444,77.192.94.242,True,True
+TX-0184,USR-0015,2025-04-27T09:00:00,138.83,CVS Pharmacy,pharmacy,US,0.2506,False,4,[],DEV-7761,248.213.68.198,True,True
+TX-0185,USR-0095,2025-04-27T09:00:00,95.48,Best Buy,electronics,US,0.2299,False,4,[],DEV-2514,138.97.26.137,True,True
+TX-0186,USR-0195,2025-04-27T00:00:00,273.3,Apple Store,digital,US,0.307,False,2,[],DEV-4555,123.106.170.155,True,True
+TX-0187,USR-0192,2025-04-28T00:00:00,422.04,CVS Pharmacy,pharmacy,US,0.3371,False,1,[],DEV-8846,235.124.104.203,True,True
+TX-0188,USR-0137,2025-04-27T09:00:00,148.12,LocalMart,retail,US,0.1062,False,4,[],DEV-6886,79.133.184.254,True,True
+TX-0189,USR-0053,2025-04-26T19:00:00,362.25,Walmart,grocery,US,0.2556,False,3,[],DEV-7073,81.211.23.113,True,True
+TX-0190,USR-0076,2025-04-26T01:00:00,12.22,Shell Gas,fuel,US,0.1981,False,4,[],DEV-3497,51.168.117.194,True,True
+TX-0191,USR-0066,2025-04-26T12:00:00,227.19,CVS Pharmacy,pharmacy,US,0.2326,False,3,[],DEV-9005,248.251.235.86,True,True
+TX-0192,USR-0048,2025-04-26T02:00:00,80.32,Unknown Vendor,unknown,US,0.2549,False,4,[],DEV-9882,254.30.17.38,True,True
+TX-0193,USR-0018,2025-04-26T06:00:00,345.13,Amazon,e-commerce,US,0.1502,False,2,[],DEV-3474,3.111.233.191,True,True
+TX-0194,USR-0169,2025-04-27T21:00:00,288.79,Apple Store,digital,US,0.3275,False,4,[],DEV-8993,5.3.210.6,True,True
+TX-0195,USR-0005,2025-04-27T23:00:00,326.38,LocalMart,retail,US,0.1922,False,3,[],DEV-9228,209.220.91.54,True,True
+TX-0196,USR-0091,2025-04-27T18:00:00,71.26,LocalMart,retail,US,0.0753,False,3,[],DEV-5379,204.203.40.191,True,True
+TX-0197,USR-0104,2025-04-26T23:00:00,5715.52,CryptoExchange,international,RU,0.9874,True,7,"[""mismatched_billing"", ""card_not_present"", ""high_amount"", ""off_hours""]",DEV-7213,97.243.28.4,True,False
+TX-0198,USR-0136,2025-04-26T21:00:00,256.81,Unknown Vendor,unknown,US,0.3017,False,1,[],DEV-1697,59.108.243.138,True,True
+TX-0199,USR-0046,2025-04-27T22:00:00,309.57,Walmart,grocery,US,0.1053,False,1,[],DEV-6152,5.106.73.203,True,True
+TX-0200,USR-0174,2025-04-27T20:00:00,77.29,Best Buy,electronics,US,0.0918,False,4,[],DEV-9856,85.196.71.40,True,True
+TX-0201,USR-0088,2025-04-26T16:00:00,28.89,Unknown Vendor,unknown,US,0.1586,False,1,[],DEV-7499,249.167.15.139,True,True
+TX-0202,USR-0111,2025-04-26T20:00:00,106.52,OverseaShop,international,US,0.198,False,4,[],DEV-4043,175.194.43.151,True,True
+TX-0203,USR-0190,2025-04-27T09:00:00,41.51,Walmart,grocery,US,0.0624,False,2,[],DEV-7383,82.184.54.46,True,True
+TX-0204,USR-0132,2025-04-28T00:00:00,4669.2,Unknown Vendor,unknown,NG,0.9256,True,10,"[""new_device"", ""off_hours"", ""card_not_present""]",DEV-7685,27.13.45.181,False,False
+TX-0205,USR-0186,2025-04-27T04:00:00,10.49,CryptoExchange,crypto,US,0.1507,False,1,[],DEV-4977,147.86.194.86,True,True
+TX-0206,USR-0043,2025-04-27T16:00:00,139.0,Best Buy,electronics,US,0.1777,False,1,[],DEV-8121,71.215.153.247,True,True
+TX-0207,USR-0153,2025-04-27T20:00:00,117.01,Unknown Vendor,unknown,US,0.0938,False,4,[],DEV-4203,118.54.69.155,True,True
+TX-0208,USR-0113,2025-04-28T00:00:00,152.84,CryptoExchange,crypto,US,0.2209,False,3,[],DEV-6484,111.69.153.164,True,True
+TX-0209,USR-0082,2025-04-26T10:00:00,218.16,CVS Pharmacy,pharmacy,US,0.0704,False,4,[],DEV-5775,189.251.124.166,True,True
+TX-0210,USR-0145,2025-04-27T00:00:00,368.34,Best Buy,electronics,US,0.1436,False,1,[],DEV-4273,152.92.13.236,True,True
+TX-0211,USR-0105,2025-04-26T03:00:00,200.11,CVS Pharmacy,pharmacy,US,0.1091,False,1,[],DEV-9180,36.155.123.129,True,True
+TX-0212,USR-0115,2025-04-26T06:00:00,323.28,Shell Gas,fuel,US,0.2783,False,1,[],DEV-8851,150.205.214.18,True,True
+TX-0213,USR-0197,2025-04-27T01:00:00,269.25,LocalMart,retail,US,0.3209,False,1,[],DEV-5067,169.181.85.22,True,True
+TX-0214,USR-0028,2025-04-26T12:00:00,435.23,CryptoExchange,crypto,US,0.1227,False,4,[],DEV-1172,26.132.113.113,True,True
+TX-0215,USR-0076,2025-04-26T20:00:00,4202.87,OverseaShop,international,UA,0.9285,True,9,"[""high_amount"", ""new_device"", ""mismatched_billing""]",DEV-7815,236.43.59.72,False,False
+TX-0216,USR-0185,2025-04-27T11:00:00,219.9,LocalMart,retail,US,0.1719,False,4,[],DEV-8412,82.34.153.22,True,True
+TX-0217,USR-0142,2025-04-26T03:00:00,996.49,OverseaShop,unknown,NG,0.8126,True,28,"[""off_hours"", ""unusual_location""]",DEV-3623,85.218.236.118,True,True
+TX-0218,USR-0053,2025-04-27T13:00:00,4241.57,CryptoExchange,international,RU,0.9191,True,18,"[""high_amount"", ""card_not_present"", ""unusual_location""]",DEV-5560,193.32.52.95,False,False
+TX-0219,USR-0153,2025-04-27T17:00:00,303.46,Best Buy,electronics,US,0.1764,False,3,[],DEV-7367,157.200.58.178,True,True
+TX-0220,USR-0158,2025-04-27T02:00:00,279.73,OverseaShop,international,US,0.2867,False,3,[],DEV-2388,173.68.160.60,True,True
+TX-0221,USR-0048,2025-04-27T09:00:00,1817.46,OverseaShop,crypto,RU,0.8208,True,18,"[""unusual_location"", ""off_hours"", ""new_device"", ""card_not_present""]",DEV-8973,163.88.85.250,False,False
+TX-0222,USR-0125,2025-04-26T20:00:00,28.86,Apple Store,digital,US,0.1321,False,1,[],DEV-3236,50.196.253.209,True,True
+TX-0223,USR-0043,2025-04-26T05:00:00,189.96,OverseaShop,international,US,0.2956,False,4,[],DEV-2354,145.15.112.149,True,True
+TX-0224,USR-0147,2025-04-27T22:00:00,2756.14,OverseaShop,international,BR,0.7979,True,29,"[""off_hours"", ""mismatched_billing"", ""high_amount""]",DEV-2871,69.187.21.225,False,True
+TX-0225,USR-0054,2025-04-27T18:00:00,3390.07,CryptoExchange,crypto,BR,0.9898,True,7,"[""mismatched_billing"", ""high_amount"", ""unusual_location""]",DEV-6744,221.219.84.71,True,True
+TX-0226,USR-0132,2025-04-27T21:00:00,3852.09,Unknown Vendor,crypto,UA,0.7959,True,27,"[""velocity_spike"", ""off_hours"", ""mismatched_billing""]",DEV-2560,35.210.30.141,True,False
+TX-0227,USR-0195,2025-04-27T16:00:00,70.08,CVS Pharmacy,pharmacy,US,0.1195,False,2,[],DEV-7434,126.72.137.212,True,True
+TX-0228,USR-0104,2025-04-27T00:00:00,38.6,OverseaShop,international,US,0.2802,False,1,[],DEV-9447,192.142.188.232,True,True
+TX-0229,USR-0056,2025-04-26T17:00:00,5863.01,OverseaShop,crypto,NG,0.9546,True,25,"[""card_not_present"", ""velocity_spike"", ""high_amount"", ""new_device""]",DEV-8039,212.108.253.137,False,False
+TX-0230,USR-0175,2025-04-26T13:00:00,63.11,Apple Store,digital,US,0.2998,False,3,[],DEV-1793,12.50.235.8,True,True
+TX-0231,USR-0052,2025-04-27T17:00:00,201.37,Shell Gas,fuel,US,0.0102,False,4,[],DEV-3161,226.154.81.140,True,True
+TX-0232,USR-0014,2025-04-27T19:00:00,116.42,Unknown Vendor,unknown,US,0.1364,False,2,[],DEV-7493,161.156.119.219,True,True
+TX-0233,USR-0020,2025-04-26T07:00:00,318.15,Walmart,grocery,US,0.0104,False,4,[],DEV-3174,152.115.227.4,True,True
+TX-0234,USR-0023,2025-04-28T00:00:00,7908.85,OverseaShop,unknown,BR,0.9868,True,20,"[""unusual_location"", ""new_device""]",DEV-2678,27.160.188.153,False,True
+TX-0235,USR-0106,2025-04-27T16:00:00,1395.18,OverseaShop,unknown,UA,0.8721,True,19,"[""card_not_present"", ""unusual_location"", ""mismatched_billing""]",DEV-8248,221.111.44.51,False,False
+TX-0236,USR-0064,2025-04-26T02:00:00,161.43,CryptoExchange,crypto,US,0.156,False,2,[],DEV-5537,166.43.127.145,True,True
+TX-0237,USR-0053,2025-04-26T04:00:00,382.31,Amazon,e-commerce,US,0.2339,False,3,[],DEV-9482,156.96.200.151,True,True
+TX-0238,USR-0127,2025-04-26T07:00:00,353.79,Amazon,e-commerce,US,0.2799,False,2,[],DEV-7322,29.123.255.36,True,True
+TX-0239,USR-0196,2025-04-26T15:00:00,9385.88,CryptoExchange,international,RU,0.9722,True,18,"[""off_hours"", ""card_not_present"", ""unusual_location""]",DEV-8717,245.37.8.34,False,False
+TX-0240,USR-0109,2025-04-27T21:00:00,230.44,CryptoExchange,crypto,US,0.2237,False,4,[],DEV-7590,22.78.142.42,True,True
+TX-0241,USR-0138,2025-04-27T05:00:00,232.53,Walmart,grocery,US,0.0791,False,2,[],DEV-6353,101.33.158.223,True,True
+TX-0242,USR-0030,2025-04-26T02:00:00,30.77,CVS Pharmacy,pharmacy,US,0.0393,False,4,[],DEV-8428,157.28.158.89,True,True
+TX-0243,USR-0128,2025-04-27T17:00:00,320.02,Amazon,e-commerce,US,0.2485,False,2,[],DEV-6680,134.132.85.190,True,True
+TX-0244,USR-0086,2025-04-27T16:00:00,331.16,Best Buy,electronics,US,0.0501,False,1,[],DEV-8034,70.32.134.39,True,True
+TX-0245,USR-0095,2025-04-26T17:00:00,232.3,OverseaShop,international,US,0.0288,False,2,[],DEV-3577,66.52.59.116,True,True
+TX-0246,USR-0063,2025-04-26T01:00:00,6.14,LocalMart,retail,US,0.302,False,1,[],DEV-1753,121.186.196.76,True,True
+TX-0247,USR-0058,2025-04-27T13:00:00,251.02,Amazon,e-commerce,US,0.3207,False,4,[],DEV-6272,64.213.163.138,True,True
+TX-0248,USR-0046,2025-04-27T20:00:00,170.9,Apple Store,digital,US,0.1807,False,1,[],DEV-4656,206.23.205.35,True,True
+TX-0249,USR-0142,2025-04-26T19:00:00,349.22,Best Buy,electronics,US,0.1156,False,1,[],DEV-8483,3.188.102.149,True,True
+TX-0250,USR-0152,2025-04-26T12:00:00,334.11,Best Buy,electronics,US,0.0925,False,3,[],DEV-9083,198.100.125.77,True,True
+TX-0251,USR-0053,2025-04-28T00:00:00,1008.02,CryptoExchange,unknown,NG,0.8662,True,29,"[""new_device"", ""card_not_present"", ""velocity_spike"", ""high_amount""]",DEV-9680,252.121.214.251,True,True
+TX-0252,USR-0180,2025-04-27T15:00:00,46.4,Best Buy,electronics,US,0.3232,False,4,[],DEV-7102,118.43.48.68,True,True
+TX-0253,USR-0180,2025-04-26T08:00:00,1451.03,OverseaShop,unknown,BR,0.8733,True,12,"[""velocity_spike"", ""mismatched_billing"", ""new_device""]",DEV-6345,82.231.139.119,False,False
+TX-0254,USR-0081,2025-04-26T11:00:00,74.16,Walmart,grocery,US,0.0659,False,4,[],DEV-7660,31.183.106.231,True,True
+TX-0255,USR-0176,2025-04-27T05:00:00,122.93,OverseaShop,international,US,0.0508,False,2,[],DEV-5984,212.20.110.167,True,True
+TX-0256,USR-0132,2025-04-27T15:00:00,321.47,Walmart,grocery,US,0.3393,False,4,[],DEV-1802,174.153.133.89,True,True
+TX-0257,USR-0025,2025-04-27T23:00:00,385.3,CryptoExchange,crypto,US,0.199,False,2,[],DEV-8570,27.71.62.6,True,True
+TX-0258,USR-0176,2025-04-27T21:00:00,63.17,CVS Pharmacy,pharmacy,US,0.29,False,3,[],DEV-2376,150.132.38.11,True,True
+TX-0259,USR-0024,2025-04-27T20:00:00,406.61,CVS Pharmacy,pharmacy,US,0.1608,False,2,[],DEV-6432,32.21.236.25,True,True
+TX-0260,USR-0008,2025-04-27T14:00:00,197.75,Apple Store,digital,US,0.2563,False,4,[],DEV-7270,175.218.88.181,True,True
+TX-0261,USR-0009,2025-04-27T11:00:00,127.37,Shell Gas,fuel,US,0.1616,False,2,[],DEV-5026,166.151.255.210,True,True
+TX-0262,USR-0108,2025-04-26T13:00:00,32.14,OverseaShop,international,US,0.1051,False,2,[],DEV-4267,165.127.9.195,True,True
+TX-0263,USR-0145,2025-04-26T03:00:00,218.46,Unknown Vendor,unknown,US,0.2757,False,3,[],DEV-9231,83.198.138.92,True,True
+TX-0264,USR-0015,2025-04-27T23:00:00,270.72,Unknown Vendor,unknown,US,0.02,False,3,[],DEV-8728,136.183.119.81,True,True
+TX-0265,USR-0196,2025-04-27T18:00:00,297.3,CVS Pharmacy,pharmacy,US,0.1006,False,1,[],DEV-4594,148.198.181.88,True,True
+TX-0266,USR-0152,2025-04-27T13:00:00,268.67,CVS Pharmacy,pharmacy,US,0.2841,False,3,[],DEV-1462,181.180.72.96,True,True
+TX-0267,USR-0015,2025-04-26T17:00:00,142.53,LocalMart,retail,US,0.1767,False,1,[],DEV-4811,155.112.10.244,True,True
+TX-0268,USR-0088,2025-04-28T00:00:00,413.46,Unknown Vendor,unknown,US,0.0785,False,2,[],DEV-3907,236.165.30.11,True,True
+TX-0269,USR-0135,2025-04-27T15:00:00,318.59,Apple Store,digital,US,0.0582,False,1,[],DEV-6978,246.37.191.202,True,True
+TX-0270,USR-0188,2025-04-26T11:00:00,154.77,Walmart,grocery,US,0.1197,False,2,[],DEV-8157,203.249.162.89,True,True
+TX-0271,USR-0188,2025-04-26T03:00:00,6833.98,Unknown Vendor,international,CN,0.9708,True,23,"[""new_device"", ""velocity_spike""]",DEV-5825,33.90.0.200,True,True
+TX-0272,USR-0085,2025-04-26T12:00:00,2384.11,Unknown Vendor,international,UA,0.8059,True,23,"[""new_device"", ""unusual_location""]",DEV-2274,61.177.163.85,False,True
+TX-0273,USR-0178,2025-04-26T03:00:00,203.75,Unknown Vendor,unknown,US,0.1002,False,2,[],DEV-2110,90.131.55.0,True,True
+TX-0274,USR-0123,2025-04-27T21:00:00,4612.52,CryptoExchange,crypto,RU,0.8333,True,17,"[""off_hours"", ""new_device"", ""high_amount""]",DEV-4695,42.231.37.17,False,False
+TX-0275,USR-0158,2025-04-27T18:00:00,3773.73,OverseaShop,unknown,RU,0.9597,True,22,"[""velocity_spike"", ""off_hours""]",DEV-8909,181.15.220.84,False,False
+TX-0276,USR-0179,2025-04-27T21:00:00,152.34,Walmart,grocery,US,0.3413,False,4,[],DEV-9849,68.144.152.121,True,True
+TX-0277,USR-0076,2025-04-27T18:00:00,4218.25,Unknown Vendor,unknown,BR,0.8684,True,16,"[""new_device"", ""high_amount""]",DEV-8869,52.49.13.105,False,False
+TX-0278,USR-0121,2025-04-27T19:00:00,380.48,OverseaShop,international,US,0.1148,False,4,[],DEV-9013,230.135.46.198,True,True
+TX-0279,USR-0012,2025-04-27T13:00:00,399.04,Unknown Vendor,unknown,US,0.1356,False,4,[],DEV-5313,113.238.134.115,True,True
+TX-0280,USR-0022,2025-04-27T07:00:00,32.43,Apple Store,digital,US,0.2658,False,1,[],DEV-6632,207.211.116.31,True,True
+TX-0281,USR-0147,2025-04-27T00:00:00,191.29,LocalMart,retail,US,0.1921,False,4,[],DEV-4860,122.153.40.202,True,True
+TX-0282,USR-0045,2025-04-26T03:00:00,5168.28,OverseaShop,international,UA,0.9631,True,9,"[""mismatched_billing"", ""new_device""]",DEV-3738,249.108.98.64,False,False
+TX-0283,USR-0153,2025-04-26T05:00:00,94.85,CryptoExchange,crypto,US,0.2897,False,2,[],DEV-5225,82.34.44.198,True,True
+TX-0284,USR-0004,2025-04-26T13:00:00,250.66,CryptoExchange,crypto,US,0.3013,False,4,[],DEV-9561,201.214.57.212,True,True
+TX-0285,USR-0138,2025-04-27T15:00:00,5729.37,Unknown Vendor,international,NG,0.8773,True,29,"[""mismatched_billing"", ""velocity_spike""]",DEV-6633,225.210.135.196,False,False
+TX-0286,USR-0010,2025-04-26T18:00:00,81.63,Amazon,e-commerce,US,0.147,False,4,[],DEV-7484,228.169.121.25,True,True
+TX-0287,USR-0087,2025-04-26T01:00:00,414.77,OverseaShop,international,US,0.315,False,1,[],DEV-5965,80.143.251.50,True,True
+TX-0288,USR-0069,2025-04-27T10:00:00,138.71,Shell Gas,fuel,US,0.2629,False,3,[],DEV-7828,155.45.96.226,True,True
+TX-0289,USR-0015,2025-04-27T11:00:00,334.72,CryptoExchange,crypto,US,0.2682,False,3,[],DEV-9442,203.81.33.159,True,True
+TX-0290,USR-0045,2025-04-26T03:00:00,184.51,LocalMart,retail,US,0.2754,False,1,[],DEV-4158,225.102.29.127,True,True
+TX-0291,USR-0071,2025-04-27T22:00:00,27.5,OverseaShop,international,US,0.1325,False,2,[],DEV-7035,211.237.203.63,True,True
+TX-0292,USR-0046,2025-04-26T05:00:00,112.66,Amazon,e-commerce,US,0.1762,False,4,[],DEV-8775,151.179.176.83,True,True
+TX-0293,USR-0147,2025-04-27T08:00:00,131.86,Walmart,grocery,US,0.1414,False,2,[],DEV-4511,220.113.115.105,True,True
+TX-0294,USR-0122,2025-04-27T07:00:00,233.41,CryptoExchange,crypto,US,0.304,False,1,[],DEV-3167,166.88.4.114,True,True
+TX-0295,USR-0109,2025-04-27T08:00:00,363.26,Apple Store,digital,US,0.1139,False,3,[],DEV-7168,219.178.235.129,True,True
+TX-0296,USR-0150,2025-04-27T11:00:00,139.45,OverseaShop,international,US,0.187,False,4,[],DEV-2676,2.191.144.152,True,True
+TX-0297,USR-0049,2025-04-26T05:00:00,4991.12,OverseaShop,crypto,CN,0.8108,True,13,"[""card_not_present"", ""mismatched_billing"", ""velocity_spike""]",DEV-3456,133.123.29.206,False,True
+TX-0298,USR-0108,2025-04-26T02:00:00,296.65,Amazon,e-commerce,US,0.3491,False,3,[],DEV-7628,100.18.97.175,True,True
+TX-0299,USR-0172,2025-04-26T02:00:00,310.41,CVS Pharmacy,pharmacy,US,0.227,False,4,[],DEV-6873,130.153.87.92,True,True
+TX-0300,USR-0175,2025-04-27T06:00:00,214.5,Walmart,grocery,US,0.2619,False,2,[],DEV-6499,168.45.113.181,True,True
+TX-0301,USR-0014,2025-04-27T10:00:00,4458.11,CryptoExchange,international,CN,0.9594,True,14,"[""mismatched_billing"", ""high_amount"", ""new_device""]",DEV-2166,121.99.61.195,False,False
+TX-0302,USR-0037,2025-04-27T15:00:00,446.59,Shell Gas,fuel,US,0.1265,False,4,[],DEV-6183,221.92.41.249,True,True
+TX-0303,USR-0071,2025-04-27T03:00:00,144.47,Shell Gas,fuel,US,0.0297,False,4,[],DEV-4430,195.86.81.250,True,True
+TX-0304,USR-0110,2025-04-27T19:00:00,278.44,Shell Gas,fuel,US,0.2254,False,4,[],DEV-8821,99.2.19.102,True,True
+TX-0305,USR-0005,2025-04-26T02:00:00,427.78,Unknown Vendor,unknown,US,0.3133,False,2,[],DEV-1067,161.127.115.176,True,True
+TX-0306,USR-0043,2025-04-27T05:00:00,50.71,Shell Gas,fuel,US,0.1811,False,3,[],DEV-2069,211.23.152.148,True,True
+TX-0307,USR-0088,2025-04-26T19:00:00,270.38,LocalMart,retail,US,0.1249,False,2,[],DEV-9031,92.96.84.206,True,True
+TX-0308,USR-0188,2025-04-27T23:00:00,104.82,CVS Pharmacy,pharmacy,US,0.3449,False,2,[],DEV-1359,151.86.63.187,True,True
+TX-0309,USR-0153,2025-04-26T03:00:00,171.96,Amazon,e-commerce,US,0.2277,False,1,[],DEV-1785,170.55.10.24,True,True
+TX-0310,USR-0122,2025-04-26T04:00:00,190.47,Walmart,grocery,US,0.1393,False,3,[],DEV-3508,53.4.154.215,True,True
+TX-0311,USR-0108,2025-04-26T06:00:00,299.8,Walmart,grocery,US,0.1018,False,2,[],DEV-2718,131.60.144.58,True,True
+TX-0312,USR-0134,2025-04-27T18:00:00,93.4,OverseaShop,international,US,0.0779,False,3,[],DEV-4304,92.209.151.82,True,True
+TX-0313,USR-0085,2025-04-27T22:00:00,225.88,LocalMart,retail,US,0.0806,False,4,[],DEV-4842,1.6.45.56,True,True
+TX-0314,USR-0186,2025-04-26T12:00:00,71.37,OverseaShop,international,US,0.0406,False,1,[],DEV-2659,232.131.118.233,True,True
+TX-0315,USR-0011,2025-04-27T06:00:00,211.6,Best Buy,electronics,US,0.0439,False,2,[],DEV-5760,93.160.218.59,True,True
+TX-0316,USR-0085,2025-04-27T18:00:00,9.3,Amazon,e-commerce,US,0.0571,False,2,[],DEV-6857,229.224.137.47,True,True
+TX-0317,USR-0070,2025-04-27T01:00:00,86.38,Unknown Vendor,unknown,US,0.1463,False,4,[],DEV-7319,177.244.215.85,True,True
+TX-0318,USR-0027,2025-04-27T17:00:00,314.8,Shell Gas,fuel,US,0.0299,False,2,[],DEV-7816,234.247.224.92,True,True
+TX-0319,USR-0124,2025-04-26T09:00:00,351.73,CryptoExchange,crypto,US,0.2179,False,2,[],DEV-8997,29.210.225.23,True,True
+TX-0320,USR-0172,2025-04-27T20:00:00,296.46,Best Buy,electronics,US,0.0142,False,2,[],DEV-6542,133.48.221.127,True,True
+TX-0321,USR-0143,2025-04-26T18:00:00,300.35,Unknown Vendor,unknown,US,0.2281,False,2,[],DEV-1894,3.80.240.253,True,True
+TX-0322,USR-0072,2025-04-27T14:00:00,339.39,Walmart,grocery,US,0.119,False,3,[],DEV-1824,130.114.193.206,True,True
+TX-0323,USR-0027,2025-04-27T09:00:00,4794.12,Unknown Vendor,crypto,BR,0.9363,True,19,"[""high_amount"", ""new_device"", ""mismatched_billing""]",DEV-7609,106.18.0.46,True,True
+TX-0324,USR-0085,2025-04-26T08:00:00,8543.96,CryptoExchange,crypto,BR,0.8718,True,6,"[""mismatched_billing"", ""new_device""]",DEV-8751,184.186.231.58,False,True
+TX-0325,USR-0141,2025-04-28T00:00:00,163.04,Unknown Vendor,unknown,US,0.2254,False,3,[],DEV-9552,96.54.23.84,True,True
+TX-0326,USR-0028,2025-04-26T17:00:00,370.72,Shell Gas,fuel,US,0.2625,False,4,[],DEV-5166,157.100.96.61,True,True
+TX-0327,USR-0028,2025-04-26T23:00:00,208.39,CVS Pharmacy,pharmacy,US,0.2757,False,3,[],DEV-7790,12.63.230.234,True,True
+TX-0328,USR-0002,2025-04-26T06:00:00,430.5,Apple Store,digital,US,0.0558,False,4,[],DEV-9689,189.24.221.247,True,True
+TX-0329,USR-0027,2025-04-26T16:00:00,312.86,Shell Gas,fuel,US,0.069,False,2,[],DEV-7347,169.164.196.214,True,True
+TX-0330,USR-0116,2025-04-26T10:00:00,126.75,CVS Pharmacy,pharmacy,US,0.3376,False,3,[],DEV-3185,36.211.153.160,True,True
+TX-0331,USR-0176,2025-04-26T03:00:00,286.5,LocalMart,retail,US,0.0783,False,3,[],DEV-6657,236.67.91.165,True,True
+TX-0332,USR-0173,2025-04-26T03:00:00,343.54,Walmart,grocery,US,0.2012,False,4,[],DEV-9747,74.216.6.54,True,True
+TX-0333,USR-0053,2025-04-27T23:00:00,2064.34,CryptoExchange,unknown,RU,0.901,True,14,"[""velocity_spike"", ""unusual_location"", ""high_amount"", ""mismatched_billing""]",DEV-9866,9.183.231.52,False,True
+TX-0334,USR-0131,2025-04-26T13:00:00,335.37,CVS Pharmacy,pharmacy,US,0.2008,False,2,[],DEV-5712,178.24.195.198,True,True
+TX-0335,USR-0052,2025-04-26T22:00:00,434.8,Unknown Vendor,unknown,US,0.0283,False,3,[],DEV-8259,213.115.188.100,True,True
+TX-0336,USR-0048,2025-04-26T02:00:00,135.91,CVS Pharmacy,pharmacy,US,0.0703,False,1,[],DEV-3847,189.61.193.20,True,True
+TX-0337,USR-0002,2025-04-26T21:00:00,252.69,Best Buy,electronics,US,0.0542,False,3,[],DEV-6415,120.79.20.78,True,True
+TX-0338,USR-0126,2025-04-27T04:00:00,27.63,Apple Store,digital,US,0.327,False,3,[],DEV-6866,19.162.112.94,True,True
+TX-0339,USR-0024,2025-04-26T15:00:00,354.88,Walmart,grocery,US,0.0642,False,4,[],DEV-6724,57.109.169.169,True,True
+TX-0340,USR-0144,2025-04-27T01:00:00,102.21,Best Buy,electronics,US,0.2659,False,4,[],DEV-1144,30.177.228.123,True,True
+TX-0341,USR-0175,2025-04-26T07:00:00,413.78,Apple Store,digital,US,0.0929,False,1,[],DEV-6258,98.58.197.131,True,True
+TX-0342,USR-0132,2025-04-26T14:00:00,15.99,Best Buy,electronics,US,0.1857,False,3,[],DEV-9335,115.249.22.151,True,True
+TX-0343,USR-0043,2025-04-26T07:00:00,147.54,CVS Pharmacy,pharmacy,US,0.038,False,1,[],DEV-9814,137.3.33.107,True,True
+TX-0344,USR-0053,2025-04-26T06:00:00,389.9,CVS Pharmacy,pharmacy,US,0.1542,False,1,[],DEV-9810,213.222.36.78,True,True
+TX-0345,USR-0059,2025-04-27T23:00:00,7036.75,Unknown Vendor,unknown,NG,0.7302,True,30,"[""off_hours"", ""high_amount"", ""mismatched_billing""]",DEV-5237,105.198.230.207,False,False
+TX-0346,USR-0194,2025-04-26T05:00:00,243.0,Walmart,grocery,US,0.2281,False,1,[],DEV-1745,180.37.183.54,True,True
+TX-0347,USR-0098,2025-04-27T06:00:00,274.92,Best Buy,electronics,US,0.1057,False,4,[],DEV-7473,211.15.242.80,True,True
+TX-0348,USR-0163,2025-04-26T14:00:00,65.69,CVS Pharmacy,pharmacy,US,0.1429,False,3,[],DEV-3360,77.191.5.72,True,True
+TX-0349,USR-0186,2025-04-27T17:00:00,843.76,OverseaShop,unknown,UA,0.8811,True,14,"[""card_not_present"", ""mismatched_billing""]",DEV-6633,55.211.72.82,False,True
+TX-0350,USR-0193,2025-04-27T08:00:00,56.01,CVS Pharmacy,pharmacy,US,0.2381,False,1,[],DEV-9992,119.37.148.34,True,True
+TX-0351,USR-0092,2025-04-27T08:00:00,92.85,Walmart,grocery,US,0.2074,False,3,[],DEV-3100,172.120.51.145,True,True
+TX-0352,USR-0085,2025-04-26T09:00:00,405.55,Walmart,grocery,US,0.118,False,4,[],DEV-6008,178.78.186.161,True,True
+TX-0353,USR-0174,2025-04-26T21:00:00,842.04,OverseaShop,international,RU,0.7865,True,25,"[""velocity_spike"", ""mismatched_billing"", ""unusual_location""]",DEV-6432,225.245.236.228,False,False
+TX-0354,USR-0036,2025-04-26T13:00:00,83.22,Walmart,grocery,US,0.2163,False,3,[],DEV-9824,51.134.39.38,True,True
+TX-0355,USR-0197,2025-04-27T23:00:00,286.07,LocalMart,retail,US,0.2863,False,4,[],DEV-4485,233.18.133.241,True,True
+TX-0356,USR-0035,2025-04-26T07:00:00,167.79,Shell Gas,fuel,US,0.0859,False,3,[],DEV-8613,129.46.203.186,True,True
+TX-0357,USR-0194,2025-04-26T16:00:00,299.89,Amazon,e-commerce,US,0.2983,False,2,[],DEV-9423,36.228.81.91,True,True
+TX-0358,USR-0092,2025-04-26T12:00:00,298.44,Apple Store,digital,US,0.339,False,4,[],DEV-1662,57.249.118.32,True,True
+TX-0359,USR-0100,2025-04-27T08:00:00,109.14,Unknown Vendor,unknown,US,0.2373,False,3,[],DEV-8695,235.232.23.20,True,True
+TX-0360,USR-0190,2025-04-26T07:00:00,50.94,Unknown Vendor,unknown,US,0.3393,False,3,[],DEV-5314,149.89.192.193,True,True
+TX-0361,USR-0097,2025-04-27T01:00:00,295.73,Apple Store,digital,US,0.2941,False,3,[],DEV-4651,133.207.180.176,True,True
+TX-0362,USR-0113,2025-04-26T17:00:00,399.79,OverseaShop,international,US,0.0122,False,2,[],DEV-3713,59.39.143.108,True,True
+TX-0363,USR-0170,2025-04-27T15:00:00,75.02,Shell Gas,fuel,US,0.2147,False,1,[],DEV-4773,107.169.58.246,True,True
+TX-0364,USR-0042,2025-04-26T05:00:00,4967.48,Unknown Vendor,unknown,BR,0.8795,True,6,"[""off_hours"", ""mismatched_billing""]",DEV-3207,162.20.75.28,False,True
+TX-0365,USR-0185,2025-04-26T15:00:00,271.71,CryptoExchange,crypto,US,0.2016,False,1,[],DEV-5644,243.43.110.229,True,True
+TX-0366,USR-0154,2025-04-26T10:00:00,390.95,OverseaShop,international,US,0.068,False,4,[],DEV-3338,204.93.135.85,True,True
+TX-0367,USR-0059,2025-04-26T02:00:00,415.45,Unknown Vendor,unknown,US,0.2128,False,1,[],DEV-7196,99.67.55.8,True,True
+TX-0368,USR-0154,2025-04-27T12:00:00,8278.45,Unknown Vendor,international,BR,0.8562,True,8,"[""new_device"", ""off_hours""]",DEV-1639,225.60.47.246,False,True
+TX-0369,USR-0134,2025-04-26T14:00:00,404.15,Amazon,e-commerce,US,0.2735,False,4,[],DEV-7892,95.22.219.117,True,True
+TX-0370,USR-0109,2025-04-26T18:00:00,160.98,CryptoExchange,crypto,US,0.2836,False,1,[],DEV-3193,66.244.119.42,True,True
+TX-0371,USR-0031,2025-04-27T06:00:00,8427.87,Unknown Vendor,international,RU,0.8303,True,28,"[""off_hours"", ""mismatched_billing""]",DEV-9515,2.192.105.161,False,False
+TX-0372,USR-0145,2025-04-26T21:00:00,117.87,Apple Store,digital,US,0.3007,False,4,[],DEV-6990,157.141.203.104,True,True
+TX-0373,USR-0144,2025-04-26T22:00:00,353.79,LocalMart,retail,US,0.174,False,3,[],DEV-8925,65.157.176.203,True,True
+TX-0374,USR-0103,2025-04-26T01:00:00,8238.49,CryptoExchange,international,RU,0.898,True,10,"[""unusual_location"", ""off_hours""]",DEV-6544,206.26.82.199,True,False
+TX-0375,USR-0017,2025-04-27T19:00:00,214.89,Shell Gas,fuel,US,0.2141,False,1,[],DEV-5310,57.189.40.19,True,True
+TX-0376,USR-0183,2025-04-26T02:00:00,419.15,CryptoExchange,crypto,US,0.1462,False,3,[],DEV-1941,243.89.253.224,True,True
+TX-0377,USR-0050,2025-04-28T00:00:00,383.5,CVS Pharmacy,pharmacy,US,0.3265,False,3,[],DEV-1550,201.118.86.18,True,True
+TX-0378,USR-0071,2025-04-27T01:00:00,296.48,CVS Pharmacy,pharmacy,US,0.3417,False,1,[],DEV-7544,91.202.207.102,True,True
+TX-0379,USR-0141,2025-04-26T15:00:00,332.93,Amazon,e-commerce,US,0.0333,False,1,[],DEV-5661,186.178.177.141,True,True
+TX-0380,USR-0028,2025-04-27T10:00:00,9178.6,OverseaShop,unknown,BR,0.8428,True,13,"[""new_device"", ""off_hours""]",DEV-2185,129.150.174.59,True,True
+TX-0381,USR-0145,2025-04-26T14:00:00,116.31,Apple Store,digital,US,0.1605,False,4,[],DEV-8923,198.124.173.234,True,True
+TX-0382,USR-0030,2025-04-26T05:00:00,403.95,OverseaShop,international,US,0.3031,False,4,[],DEV-5224,18.195.112.117,True,True
+TX-0383,USR-0180,2025-04-27T04:00:00,430.17,CryptoExchange,crypto,US,0.1856,False,1,[],DEV-5314,64.147.47.204,True,True
+TX-0384,USR-0081,2025-04-26T05:00:00,38.83,Unknown Vendor,unknown,US,0.3267,False,4,[],DEV-6792,56.137.93.97,True,True
+TX-0385,USR-0053,2025-04-26T17:00:00,109.51,CVS Pharmacy,pharmacy,US,0.0923,False,3,[],DEV-4755,52.127.182.79,True,True
+TX-0386,USR-0158,2025-04-27T18:00:00,414.48,Walmart,grocery,US,0.2398,False,4,[],DEV-1108,196.21.246.190,True,True
+TX-0387,USR-0126,2025-04-26T09:00:00,224.09,Unknown Vendor,unknown,US,0.345,False,3,[],DEV-3996,253.143.203.113,True,True
+TX-0388,USR-0118,2025-04-26T12:00:00,1271.09,OverseaShop,unknown,BR,0.9358,True,21,"[""new_device"", ""card_not_present"", ""unusual_location""]",DEV-2972,179.235.161.4,False,False
+TX-0389,USR-0157,2025-04-26T11:00:00,3631.29,Unknown Vendor,international,CN,0.8855,True,13,"[""velocity_spike"", ""new_device""]",DEV-6621,94.94.255.217,False,True
+TX-0390,USR-0143,2025-04-27T01:00:00,8232.64,OverseaShop,unknown,RU,0.7955,True,23,"[""unusual_location"", ""high_amount"", ""velocity_spike"", ""mismatched_billing""]",DEV-8081,220.195.100.74,True,True
+TX-0391,USR-0125,2025-04-26T18:00:00,83.59,Amazon,e-commerce,US,0.1799,False,3,[],DEV-5915,65.24.203.50,True,True
+TX-0392,USR-0162,2025-04-26T04:00:00,31.72,Shell Gas,fuel,US,0.2867,False,4,[],DEV-2577,116.171.133.184,True,True
+TX-0393,USR-0006,2025-04-27T01:00:00,253.08,LocalMart,retail,US,0.2854,False,3,[],DEV-7746,32.179.101.89,True,True
+TX-0394,USR-0021,2025-04-27T06:00:00,149.67,Unknown Vendor,unknown,US,0.1836,False,4,[],DEV-7243,158.146.237.74,True,True
+TX-0395,USR-0019,2025-04-27T14:00:00,192.71,Unknown Vendor,unknown,US,0.2182,False,4,[],DEV-2296,42.175.116.160,True,True
+TX-0396,USR-0070,2025-04-27T04:00:00,321.14,Best Buy,electronics,US,0.2158,False,4,[],DEV-8289,200.185.230.211,True,True
+TX-0397,USR-0170,2025-04-27T14:00:00,385.12,Shell Gas,fuel,US,0.0525,False,2,[],DEV-5122,241.40.107.85,True,True
+TX-0398,USR-0141,2025-04-26T23:00:00,47.52,Walmart,grocery,US,0.3285,False,4,[],DEV-1881,7.203.42.53,True,True
+TX-0399,USR-0080,2025-04-27T08:00:00,74.1,Apple Store,digital,US,0.2326,False,4,[],DEV-4757,64.145.226.64,True,True
+TX-0400,USR-0084,2025-04-27T16:00:00,378.14,LocalMart,retail,US,0.0197,False,3,[],DEV-8801,120.139.227.69,True,True
+TX-0401,USR-0135,2025-04-26T04:00:00,83.78,LocalMart,retail,US,0.2132,False,4,[],DEV-9745,80.177.246.116,True,True
+TX-0402,USR-0078,2025-04-27T19:00:00,142.0,OverseaShop,international,US,0.1501,False,2,[],DEV-1172,1.69.176.146,True,True
+TX-0403,USR-0077,2025-04-26T18:00:00,8.7,LocalMart,retail,US,0.3235,False,4,[],DEV-1149,197.220.149.118,True,True
+TX-0404,USR-0102,2025-04-28T00:00:00,171.27,LocalMart,retail,US,0.15,False,4,[],DEV-5094,42.199.193.112,True,True
+TX-0405,USR-0073,2025-04-27T08:00:00,192.9,Walmart,grocery,US,0.0915,False,3,[],DEV-9715,208.137.211.96,True,True
+TX-0406,USR-0005,2025-04-27T20:00:00,1988.63,OverseaShop,crypto,BR,0.7498,True,13,"[""off_hours"", ""new_device"", ""unusual_location"", ""velocity_spike""]",DEV-3492,13.11.95.52,False,False
+TX-0407,USR-0056,2025-04-26T20:00:00,108.6,Amazon,e-commerce,US,0.0612,False,4,[],DEV-6601,108.159.255.190,True,True
+TX-0408,USR-0015,2025-04-26T19:00:00,151.96,Amazon,e-commerce,US,0.2968,False,2,[],DEV-5366,199.200.36.240,True,True
+TX-0409,USR-0004,2025-04-27T13:00:00,403.59,CVS Pharmacy,pharmacy,US,0.095,False,4,[],DEV-2998,250.127.197.226,True,True
+TX-0410,USR-0134,2025-04-27T09:00:00,93.64,Amazon,e-commerce,US,0.26,False,1,[],DEV-4415,122.199.159.165,True,True
+TX-0411,USR-0171,2025-04-27T14:00:00,7279.1,CryptoExchange,crypto,NG,0.8684,True,25,"[""unusual_location"", ""velocity_spike"", ""high_amount""]",DEV-4568,250.57.120.222,False,False
+TX-0412,USR-0011,2025-04-27T07:00:00,58.24,Apple Store,digital,US,0.2783,False,1,[],DEV-8786,177.79.190.45,True,True
+TX-0413,USR-0195,2025-04-27T09:00:00,227.46,Shell Gas,fuel,US,0.2432,False,3,[],DEV-1983,16.182.78.54,True,True
+TX-0414,USR-0113,2025-04-27T16:00:00,108.54,OverseaShop,international,US,0.3438,False,3,[],DEV-4161,6.193.183.68,True,True
+TX-0415,USR-0139,2025-04-27T08:00:00,220.96,Amazon,e-commerce,US,0.1588,False,3,[],DEV-9029,49.95.178.165,True,True
+TX-0416,USR-0018,2025-04-26T02:00:00,127.52,OverseaShop,international,US,0.2927,False,2,[],DEV-9702,40.230.151.134,True,True
+TX-0417,USR-0188,2025-04-26T14:00:00,207.07,Unknown Vendor,unknown,US,0.2738,False,4,[],DEV-4039,227.9.186.122,True,True
+TX-0418,USR-0049,2025-04-27T04:00:00,297.94,Walmart,grocery,US,0.1932,False,4,[],DEV-9586,175.254.78.144,True,True
+TX-0419,USR-0012,2025-04-27T04:00:00,290.2,CryptoExchange,crypto,US,0.0476,False,1,[],DEV-3126,46.16.103.54,True,True
+TX-0420,USR-0169,2025-04-26T17:00:00,48.95,CVS Pharmacy,pharmacy,US,0.2041,False,4,[],DEV-9026,135.131.25.187,True,True
+TX-0421,USR-0168,2025-04-27T10:00:00,324.44,Apple Store,digital,US,0.0144,False,2,[],DEV-9051,238.40.239.31,True,True
+TX-0422,USR-0182,2025-04-27T01:00:00,335.85,LocalMart,retail,US,0.3127,False,3,[],DEV-1955,211.136.20.36,True,True
+TX-0423,USR-0026,2025-04-27T05:00:00,425.35,Walmart,grocery,US,0.3366,False,1,[],DEV-4784,137.197.97.98,True,True
+TX-0424,USR-0192,2025-04-26T15:00:00,258.66,CVS Pharmacy,pharmacy,US,0.3322,False,4,[],DEV-2728,197.183.234.218,True,True
+TX-0425,USR-0169,2025-04-27T18:00:00,357.65,Shell Gas,fuel,US,0.197,False,3,[],DEV-3591,137.226.180.161,True,True
+TX-0426,USR-0186,2025-04-26T13:00:00,380.96,Unknown Vendor,unknown,US,0.1502,False,4,[],DEV-6299,156.123.109.192,True,True
+TX-0427,USR-0001,2025-04-26T13:00:00,165.2,Best Buy,electronics,US,0.1638,False,4,[],DEV-1567,252.145.8.69,True,True
+TX-0428,USR-0006,2025-04-27T05:00:00,138.65,Amazon,e-commerce,US,0.0854,False,3,[],DEV-5521,236.79.48.19,True,True
+TX-0429,USR-0060,2025-04-26T19:00:00,74.47,Unknown Vendor,unknown,US,0.1001,False,2,[],DEV-5198,208.153.47.204,True,True
+TX-0430,USR-0010,2025-04-26T12:00:00,7188.11,Unknown Vendor,crypto,BR,0.9154,True,27,"[""off_hours"", ""high_amount"", ""mismatched_billing"", ""velocity_spike""]",DEV-7251,21.28.171.178,True,False
+TX-0431,USR-0163,2025-04-27T17:00:00,337.72,CVS Pharmacy,pharmacy,US,0.2988,False,1,[],DEV-7266,14.156.21.163,True,True
+TX-0432,USR-0040,2025-04-26T14:00:00,71.56,Apple Store,digital,US,0.1808,False,2,[],DEV-1827,173.201.228.46,True,True
+TX-0433,USR-0068,2025-04-27T10:00:00,3321.11,CryptoExchange,unknown,RU,0.8265,True,20,"[""card_not_present"", ""high_amount"", ""off_hours"", ""new_device""]",DEV-2393,103.222.66.69,False,False
+TX-0434,USR-0063,2025-04-26T23:00:00,92.26,Apple Store,digital,US,0.2194,False,2,[],DEV-2173,69.220.165.45,True,True
+TX-0435,USR-0089,2025-04-27T17:00:00,193.48,CryptoExchange,crypto,US,0.1284,False,3,[],DEV-1396,198.156.86.179,True,True
+TX-0436,USR-0052,2025-04-26T09:00:00,282.32,OverseaShop,international,US,0.1598,False,2,[],DEV-7124,40.43.57.27,True,True
+TX-0437,USR-0004,2025-04-27T09:00:00,417.39,Apple Store,digital,US,0.3054,False,3,[],DEV-6624,178.56.156.230,True,True
+TX-0438,USR-0053,2025-04-26T18:00:00,152.69,Amazon,e-commerce,US,0.2616,False,2,[],DEV-9952,134.132.247.72,True,True
+TX-0439,USR-0066,2025-04-26T04:00:00,172.59,Amazon,e-commerce,US,0.3181,False,1,[],DEV-3790,16.145.102.138,True,True
+TX-0440,USR-0170,2025-04-27T21:00:00,296.37,OverseaShop,international,US,0.0128,False,4,[],DEV-5445,170.184.55.9,True,True
+TX-0441,USR-0081,2025-04-27T06:00:00,107.87,CryptoExchange,crypto,US,0.1394,False,1,[],DEV-8940,222.45.95.101,True,True
+TX-0442,USR-0064,2025-04-26T16:00:00,254.51,OverseaShop,international,US,0.2522,False,1,[],DEV-9673,79.170.250.201,True,True
+TX-0443,USR-0161,2025-04-26T01:00:00,13.18,Shell Gas,fuel,US,0.2427,False,3,[],DEV-5953,61.141.31.131,True,True
+TX-0444,USR-0039,2025-04-27T00:00:00,425.14,Amazon,e-commerce,US,0.3327,False,2,[],DEV-6599,230.201.70.44,True,True
+TX-0445,USR-0107,2025-04-26T02:00:00,236.72,CryptoExchange,crypto,US,0.2405,False,2,[],DEV-4938,147.78.218.159,True,True
+TX-0446,USR-0149,2025-04-26T10:00:00,204.88,Unknown Vendor,unknown,US,0.0548,False,2,[],DEV-9869,176.103.70.158,True,True
+TX-0447,USR-0168,2025-04-26T04:00:00,409.76,LocalMart,retail,US,0.1562,False,2,[],DEV-3589,82.34.60.94,True,True
+TX-0448,USR-0106,2025-04-27T04:00:00,328.55,Shell Gas,fuel,US,0.2702,False,4,[],DEV-5970,114.140.77.96,True,True
+TX-0449,USR-0156,2025-04-27T18:00:00,87.21,Shell Gas,fuel,US,0.2692,False,3,[],DEV-4783,153.118.118.13,True,True
+TX-0450,USR-0183,2025-04-27T02:00:00,311.22,Walmart,grocery,US,0.172,False,4,[],DEV-7126,48.198.251.242,True,True
+TX-0451,USR-0070,2025-04-27T16:00:00,91.0,Shell Gas,fuel,US,0.021,False,1,[],DEV-7767,57.103.104.33,True,True
+TX-0452,USR-0118,2025-04-27T13:00:00,390.87,OverseaShop,international,US,0.1766,False,3,[],DEV-5043,110.207.21.194,True,True
+TX-0453,USR-0134,2025-04-26T02:00:00,180.4,Unknown Vendor,unknown,US,0.3293,False,1,[],DEV-2791,116.233.21.125,True,True
+TX-0454,USR-0133,2025-04-26T15:00:00,181.05,LocalMart,retail,US,0.26,False,4,[],DEV-1807,49.149.225.203,True,True
+TX-0455,USR-0177,2025-04-27T05:00:00,210.3,Best Buy,electronics,US,0.1536,False,1,[],DEV-9470,232.72.237.231,True,True
+TX-0456,USR-0101,2025-04-27T19:00:00,55.36,LocalMart,retail,US,0.2748,False,2,[],DEV-7775,83.230.12.91,True,True
+TX-0457,USR-0024,2025-04-26T19:00:00,403.99,Apple Store,digital,US,0.3146,False,4,[],DEV-5097,83.83.63.46,True,True
+TX-0458,USR-0187,2025-04-27T17:00:00,287.16,OverseaShop,international,US,0.039,False,4,[],DEV-9383,157.81.193.194,True,True
+TX-0459,USR-0042,2025-04-27T22:00:00,410.95,Shell Gas,fuel,US,0.2023,False,2,[],DEV-3369,46.26.214.157,True,True
+TX-0460,USR-0128,2025-04-27T05:00:00,3312.39,Unknown Vendor,unknown,RU,0.7688,True,24,"[""high_amount"", ""new_device"", ""card_not_present""]",DEV-9904,207.2.252.121,False,True
+TX-0461,USR-0063,2025-04-26T19:00:00,201.63,CryptoExchange,crypto,US,0.2144,False,1,[],DEV-9967,72.106.25.94,True,True
+TX-0462,USR-0171,2025-04-27T15:00:00,295.71,Amazon,e-commerce,US,0.0225,False,1,[],DEV-5889,85.44.25.55,True,True
+TX-0463,USR-0117,2025-04-26T22:00:00,76.79,Shell Gas,fuel,US,0.1067,False,2,[],DEV-6901,239.18.47.153,True,True
+TX-0464,USR-0141,2025-04-27T04:00:00,404.4,Unknown Vendor,unknown,US,0.2889,False,4,[],DEV-2063,75.241.68.62,True,True
+TX-0465,USR-0187,2025-04-26T04:00:00,3664.11,OverseaShop,unknown,RU,0.8317,True,24,"[""high_amount"", ""off_hours""]",DEV-9666,253.44.247.147,False,True
+TX-0466,USR-0158,2025-04-27T08:00:00,260.94,LocalMart,retail,US,0.2219,False,2,[],DEV-9132,134.254.252.92,True,True
+TX-0467,USR-0031,2025-04-26T09:00:00,320.32,CVS Pharmacy,pharmacy,US,0.3429,False,1,[],DEV-1392,120.60.106.212,True,True
+TX-0468,USR-0003,2025-04-26T22:00:00,153.54,Amazon,e-commerce,US,0.2005,False,2,[],DEV-4296,177.144.130.34,True,True
+TX-0469,USR-0030,2025-04-27T05:00:00,230.48,Best Buy,electronics,US,0.1201,False,1,[],DEV-6460,88.202.14.89,True,True
+TX-0470,USR-0161,2025-04-27T12:00:00,8054.28,CryptoExchange,unknown,BR,0.969,True,25,"[""new_device"", ""unusual_location""]",DEV-8546,229.171.236.211,True,False
+TX-0471,USR-0039,2025-04-26T15:00:00,5715.0,OverseaShop,unknown,UA,0.9031,True,11,"[""card_not_present"", ""velocity_spike"", ""mismatched_billing"", ""high_amount""]",DEV-5595,216.15.173.192,False,True
+TX-0472,USR-0181,2025-04-26T12:00:00,178.36,Apple Store,digital,US,0.2124,False,3,[],DEV-6152,182.16.139.211,True,True
+TX-0473,USR-0056,2025-04-27T19:00:00,395.29,OverseaShop,international,US,0.1363,False,3,[],DEV-9603,78.89.57.191,True,True
+TX-0474,USR-0188,2025-04-27T22:00:00,8746.18,CryptoExchange,international,NG,0.8398,True,9,"[""velocity_spike"", ""new_device""]",DEV-9579,80.167.73.50,True,True
+TX-0475,USR-0183,2025-04-26T05:00:00,96.31,Shell Gas,fuel,US,0.0224,False,4,[],DEV-9558,30.2.159.22,True,True
+TX-0476,USR-0027,2025-04-26T05:00:00,392.98,Apple Store,digital,US,0.1233,False,1,[],DEV-9529,197.159.11.159,True,True
+TX-0477,USR-0137,2025-04-26T08:00:00,147.79,CVS Pharmacy,pharmacy,US,0.0755,False,3,[],DEV-6228,198.225.60.139,True,True
+TX-0478,USR-0053,2025-04-27T15:00:00,126.77,Shell Gas,fuel,US,0.0152,False,1,[],DEV-9888,90.163.138.72,True,True
+TX-0479,USR-0157,2025-04-26T03:00:00,260.47,Best Buy,electronics,US,0.0682,False,3,[],DEV-6549,139.227.25.66,True,True
+TX-0480,USR-0014,2025-04-27T23:00:00,406.97,OverseaShop,international,US,0.0272,False,4,[],DEV-2410,110.200.91.228,True,True
+TX-0481,USR-0194,2025-04-26T09:00:00,144.04,Unknown Vendor,unknown,US,0.2879,False,1,[],DEV-8629,146.67.47.239,True,True
+TX-0482,USR-0121,2025-04-27T18:00:00,143.12,OverseaShop,international,US,0.2291,False,4,[],DEV-4796,243.114.73.132,True,True
+TX-0483,USR-0084,2025-04-27T01:00:00,86.59,CryptoExchange,crypto,US,0.3219,False,3,[],DEV-8426,125.15.33.243,True,True
+TX-0484,USR-0197,2025-04-27T17:00:00,218.0,Unknown Vendor,unknown,US,0.2976,False,3,[],DEV-6711,155.65.52.207,True,True
+TX-0485,USR-0137,2025-04-26T03:00:00,150.01,Walmart,grocery,US,0.2308,False,3,[],DEV-8552,103.211.122.124,True,True
+TX-0486,USR-0054,2025-04-26T13:00:00,438.38,Shell Gas,fuel,US,0.1405,False,3,[],DEV-8063,201.222.175.120,True,True
+TX-0487,USR-0030,2025-04-27T13:00:00,334.02,Walmart,grocery,US,0.252,False,4,[],DEV-8584,84.49.227.90,True,True
+TX-0488,USR-0084,2025-04-27T05:00:00,35.98,CryptoExchange,crypto,US,0.047,False,4,[],DEV-9098,166.31.46.111,True,True
+TX-0489,USR-0194,2025-04-27T16:00:00,406.95,Apple Store,digital,US,0.2263,False,1,[],DEV-3403,170.76.231.149,True,True
+TX-0490,USR-0077,2025-04-27T00:00:00,262.18,Apple Store,digital,US,0.0765,False,3,[],DEV-5989,236.222.176.45,True,True
+TX-0491,USR-0076,2025-04-26T11:00:00,277.11,Amazon,e-commerce,US,0.1835,False,2,[],DEV-2022,95.27.0.183,True,True
+TX-0492,USR-0161,2025-04-27T17:00:00,390.23,Best Buy,electronics,US,0.09,False,4,[],DEV-6212,183.195.207.195,True,True
+TX-0493,USR-0049,2025-04-26T21:00:00,98.99,LocalMart,retail,US,0.069,False,2,[],DEV-7301,216.184.213.78,True,True
+TX-0494,USR-0037,2025-04-27T06:00:00,64.75,Shell Gas,fuel,US,0.0344,False,1,[],DEV-8974,169.223.69.43,True,True
+TX-0495,USR-0160,2025-04-27T16:00:00,387.77,CryptoExchange,crypto,US,0.3138,False,4,[],DEV-3945,117.217.230.196,True,True
+TX-0496,USR-0188,2025-04-27T02:00:00,87.68,CVS Pharmacy,pharmacy,US,0.2156,False,4,[],DEV-4878,183.137.210.187,True,True
+TX-0497,USR-0149,2025-04-27T22:00:00,257.83,Amazon,e-commerce,US,0.2497,False,1,[],DEV-8889,247.40.72.143,True,True
+TX-0498,USR-0063,2025-04-26T19:00:00,39.81,LocalMart,retail,US,0.3126,False,1,[],DEV-8740,162.39.159.27,True,True
+TX-0499,USR-0147,2025-04-27T03:00:00,351.44,LocalMart,retail,US,0.1694,False,4,[],DEV-6431,108.180.150.148,True,True
+TX-0500,USR-0187,2025-04-27T14:00:00,314.3,Amazon,e-commerce,US,0.2132,False,3,[],DEV-5267,16.242.86.26,True,True
+TX-0501,USR-0125,2025-04-26T06:00:00,364.96,Best Buy,electronics,US,0.2223,False,3,[],DEV-2351,33.39.142.129,True,True
+TX-0502,USR-0190,2025-04-27T16:00:00,130.03,Apple Store,digital,US,0.3017,False,1,[],DEV-2827,155.89.77.228,True,True
+TX-0503,USR-0047,2025-04-27T01:00:00,121.26,Shell Gas,fuel,US,0.2483,False,4,[],DEV-9640,221.16.175.43,True,True
+TX-0504,USR-0193,2025-04-27T15:00:00,420.6,Apple Store,digital,US,0.0624,False,4,[],DEV-7765,198.196.121.225,True,True
+TX-0505,USR-0014,2025-04-26T02:00:00,98.83,Shell Gas,fuel,US,0.2597,False,3,[],DEV-5331,194.59.26.85,True,True
+TX-0506,USR-0098,2025-04-26T19:00:00,216.92,CryptoExchange,crypto,US,0.1719,False,2,[],DEV-7390,122.134.74.222,True,True
+TX-0507,USR-0136,2025-04-28T00:00:00,417.61,Best Buy,electronics,US,0.1626,False,3,[],DEV-1672,25.181.221.139,True,True
+TX-0508,USR-0119,2025-04-27T03:00:00,123.85,Best Buy,electronics,US,0.0434,False,4,[],DEV-4961,188.99.172.92,True,True
+TX-0509,USR-0004,2025-04-27T04:00:00,9.71,LocalMart,retail,US,0.0129,False,1,[],DEV-7737,26.53.228.179,True,True
+TX-0510,USR-0015,2025-04-27T10:00:00,117.09,Best Buy,electronics,US,0.0216,False,1,[],DEV-4552,244.62.61.44,True,True
+TX-0511,USR-0029,2025-04-26T10:00:00,172.3,Shell Gas,fuel,US,0.2697,False,2,[],DEV-4018,65.150.239.38,True,True
+TX-0512,USR-0071,2025-04-26T08:00:00,8827.45,OverseaShop,international,BR,0.7946,True,29,"[""velocity_spike"", ""unusual_location"", ""high_amount""]",DEV-2022,98.198.170.30,False,True
+TX-0513,USR-0157,2025-04-27T13:00:00,35.88,OverseaShop,international,US,0.343,False,2,[],DEV-7432,46.251.55.73,True,True
+TX-0514,USR-0184,2025-04-26T14:00:00,102.18,CryptoExchange,crypto,US,0.2287,False,4,[],DEV-5243,27.17.37.36,True,True
+TX-0515,USR-0039,2025-04-26T12:00:00,350.87,Best Buy,electronics,US,0.0164,False,4,[],DEV-1014,239.19.199.136,True,True
+TX-0516,USR-0123,2025-04-27T15:00:00,407.55,Unknown Vendor,unknown,US,0.2054,False,4,[],DEV-8144,104.35.115.1,True,True
+TX-0517,USR-0086,2025-04-27T00:00:00,58.94,OverseaShop,international,US,0.192,False,3,[],DEV-5961,103.28.46.187,True,True
+TX-0518,USR-0179,2025-04-26T14:00:00,1499.97,OverseaShop,unknown,CN,0.8441,True,10,"[""high_amount"", ""new_device"", ""unusual_location"", ""velocity_spike""]",DEV-7391,230.54.183.249,False,True
+TX-0519,USR-0126,2025-04-26T01:00:00,67.27,CVS Pharmacy,pharmacy,US,0.0757,False,2,[],DEV-7369,17.157.255.230,True,True
+TX-0520,USR-0104,2025-04-27T23:00:00,155.98,Amazon,e-commerce,US,0.1248,False,1,[],DEV-2936,55.234.76.119,True,True
+TX-0521,USR-0121,2025-04-27T20:00:00,332.28,Amazon,e-commerce,US,0.1762,False,1,[],DEV-1750,63.66.7.88,True,True
+TX-0522,USR-0117,2025-04-26T08:00:00,407.57,Amazon,e-commerce,US,0.2891,False,1,[],DEV-3796,214.32.54.58,True,True
+TX-0523,USR-0110,2025-04-26T17:00:00,360.63,Apple Store,digital,US,0.085,False,2,[],DEV-6527,208.205.166.61,True,True
+TX-0524,USR-0196,2025-04-26T05:00:00,247.92,Apple Store,digital,US,0.1193,False,2,[],DEV-1746,152.88.171.32,True,True
+TX-0525,USR-0142,2025-04-27T17:00:00,67.85,Best Buy,electronics,US,0.1512,False,3,[],DEV-3703,113.124.20.68,True,True
+TX-0526,USR-0021,2025-04-27T18:00:00,172.38,Apple Store,digital,US,0.0636,False,4,[],DEV-1104,2.91.45.145,True,True
+TX-0527,USR-0134,2025-04-26T22:00:00,313.1,OverseaShop,international,US,0.0801,False,3,[],DEV-8379,106.122.89.19,True,True
+TX-0528,USR-0161,2025-04-26T10:00:00,324.15,Shell Gas,fuel,US,0.2181,False,1,[],DEV-5934,90.214.2.120,True,True
+TX-0529,USR-0195,2025-04-27T12:00:00,444.04,Walmart,grocery,US,0.3421,False,3,[],DEV-9842,130.112.237.106,True,True
+TX-0530,USR-0128,2025-04-27T07:00:00,91.2,Amazon,e-commerce,US,0.2808,False,4,[],DEV-3888,41.22.27.186,True,True
+TX-0531,USR-0012,2025-04-27T06:00:00,198.43,CVS Pharmacy,pharmacy,US,0.1237,False,4,[],DEV-2710,190.26.90.80,True,True
+TX-0532,USR-0185,2025-04-27T23:00:00,234.13,OverseaShop,international,US,0.0341,False,2,[],DEV-8287,152.166.214.101,True,True
+TX-0533,USR-0026,2025-04-26T01:00:00,107.38,Unknown Vendor,unknown,US,0.0474,False,2,[],DEV-4884,189.211.102.192,True,True
+TX-0534,USR-0038,2025-04-27T10:00:00,214.59,Walmart,grocery,US,0.1747,False,4,[],DEV-4541,238.232.91.198,True,True
+TX-0535,USR-0070,2025-04-27T01:00:00,208.69,Shell Gas,fuel,US,0.076,False,3,[],DEV-4313,86.65.16.30,True,True
+TX-0536,USR-0044,2025-04-27T07:00:00,54.44,Shell Gas,fuel,US,0.1683,False,4,[],DEV-6629,57.151.80.87,True,True
+TX-0537,USR-0056,2025-04-26T12:00:00,385.48,LocalMart,retail,US,0.0394,False,4,[],DEV-8757,215.236.142.7,True,True
+TX-0538,USR-0112,2025-04-26T02:00:00,332.6,CryptoExchange,crypto,US,0.0939,False,3,[],DEV-4643,229.76.2.213,True,True
+TX-0539,USR-0109,2025-04-27T22:00:00,446.12,Amazon,e-commerce,US,0.2594,False,1,[],DEV-9701,101.245.50.231,True,True
+TX-0540,USR-0056,2025-04-26T17:00:00,41.98,CVS Pharmacy,pharmacy,US,0.266,False,4,[],DEV-3174,92.151.122.46,True,True
+TX-0541,USR-0147,2025-04-27T23:00:00,302.72,OverseaShop,international,US,0.065,False,4,[],DEV-1399,250.232.237.70,True,True
+TX-0542,USR-0181,2025-04-26T03:00:00,87.3,CryptoExchange,crypto,US,0.3063,False,4,[],DEV-1022,221.36.197.170,True,True
+TX-0543,USR-0176,2025-04-26T15:00:00,136.98,Amazon,e-commerce,US,0.266,False,2,[],DEV-2326,159.171.28.186,True,True
+TX-0544,USR-0094,2025-04-27T21:00:00,175.41,Walmart,grocery,US,0.1682,False,1,[],DEV-7003,45.34.104.70,True,True
+TX-0545,USR-0193,2025-04-27T03:00:00,245.14,CVS Pharmacy,pharmacy,US,0.2307,False,2,[],DEV-4693,83.180.136.216,True,True
+TX-0546,USR-0129,2025-04-27T07:00:00,33.2,Amazon,e-commerce,US,0.1274,False,4,[],DEV-9629,213.62.240.149,True,True
+TX-0547,USR-0074,2025-04-26T20:00:00,4002.87,Unknown Vendor,crypto,NG,0.9018,True,7,"[""new_device"", ""unusual_location""]",DEV-2260,28.84.141.57,False,False
+TX-0548,USR-0175,2025-04-27T11:00:00,428.69,LocalMart,retail,US,0.0177,False,4,[],DEV-9870,239.67.242.177,True,True
+TX-0549,USR-0017,2025-04-26T22:00:00,333.28,OverseaShop,international,US,0.0173,False,2,[],DEV-1361,224.118.171.210,True,True
+TX-0550,USR-0078,2025-04-26T11:00:00,6505.12,OverseaShop,international,BR,0.9324,True,27,"[""mismatched_billing"", ""off_hours"", ""new_device"", ""card_not_present""]",DEV-3161,230.156.87.133,False,False
+TX-0551,USR-0159,2025-04-27T06:00:00,71.01,Amazon,e-commerce,US,0.1067,False,2,[],DEV-3634,183.146.93.89,True,True
+TX-0552,USR-0144,2025-04-26T03:00:00,2202.92,OverseaShop,unknown,CN,0.7516,True,19,"[""velocity_spike"", ""unusual_location"", ""card_not_present""]",DEV-1568,171.162.176.75,False,False
+TX-0553,USR-0128,2025-04-27T14:00:00,139.19,LocalMart,retail,US,0.3229,False,4,[],DEV-3381,243.234.163.79,True,True
+TX-0554,USR-0122,2025-04-28T00:00:00,439.14,LocalMart,retail,US,0.1226,False,3,[],DEV-5748,249.75.226.173,True,True
+TX-0555,USR-0174,2025-04-26T04:00:00,330.58,Walmart,grocery,US,0.3161,False,2,[],DEV-2914,79.12.205.112,True,True
+TX-0556,USR-0150,2025-04-26T20:00:00,46.15,Unknown Vendor,unknown,US,0.0287,False,2,[],DEV-9625,57.142.100.11,True,True
+TX-0557,USR-0132,2025-04-27T19:00:00,383.01,LocalMart,retail,US,0.2402,False,1,[],DEV-7462,50.251.162.28,True,True
+TX-0558,USR-0095,2025-04-26T06:00:00,181.91,Unknown Vendor,unknown,US,0.2534,False,4,[],DEV-7326,96.6.145.176,True,True
+TX-0559,USR-0187,2025-04-27T02:00:00,9304.46,Unknown Vendor,international,NG,0.9561,True,19,"[""new_device"", ""mismatched_billing"", ""velocity_spike"", ""unusual_location""]",DEV-7944,187.212.71.44,False,False
+TX-0560,USR-0023,2025-04-26T15:00:00,34.42,Unknown Vendor,unknown,US,0.3364,False,4,[],DEV-1108,105.139.212.89,True,True
+TX-0561,USR-0052,2025-04-26T13:00:00,321.06,OverseaShop,international,US,0.2668,False,2,[],DEV-4047,214.195.148.251,True,True
+TX-0562,USR-0058,2025-04-27T22:00:00,376.39,Best Buy,electronics,US,0.1133,False,4,[],DEV-1439,203.1.78.134,True,True
+TX-0563,USR-0107,2025-04-27T05:00:00,60.26,OverseaShop,international,US,0.2364,False,3,[],DEV-3938,126.125.14.61,True,True
+TX-0564,USR-0149,2025-04-27T07:00:00,447.48,OverseaShop,international,US,0.0327,False,3,[],DEV-8872,145.223.132.243,True,True
+TX-0565,USR-0067,2025-04-26T04:00:00,171.07,Walmart,grocery,US,0.2592,False,1,[],DEV-3668,149.29.74.163,True,True
+TX-0566,USR-0136,2025-04-26T19:00:00,3909.25,CryptoExchange,international,CN,0.7343,True,16,"[""velocity_spike"", ""mismatched_billing""]",DEV-2258,132.99.93.48,False,False
+TX-0567,USR-0070,2025-04-27T04:00:00,372.94,Unknown Vendor,unknown,US,0.2429,False,3,[],DEV-6939,25.180.73.6,True,True
+TX-0568,USR-0088,2025-04-27T16:00:00,130.23,LocalMart,retail,US,0.2748,False,4,[],DEV-3671,27.111.79.113,True,True
+TX-0569,USR-0107,2025-04-27T12:00:00,277.98,LocalMart,retail,US,0.2927,False,1,[],DEV-8544,235.39.59.67,True,True
+TX-0570,USR-0114,2025-04-27T23:00:00,159.95,OverseaShop,international,US,0.245,False,2,[],DEV-9570,196.175.88.155,True,True
+TX-0571,USR-0021,2025-04-27T23:00:00,2734.51,OverseaShop,unknown,RU,0.9513,True,14,"[""unusual_location"", ""mismatched_billing""]",DEV-7960,177.57.39.9,True,True
+TX-0572,USR-0121,2025-04-27T22:00:00,52.98,CVS Pharmacy,pharmacy,US,0.2796,False,1,[],DEV-2948,233.129.22.33,True,True
+TX-0573,USR-0151,2025-04-27T05:00:00,340.77,Amazon,e-commerce,US,0.276,False,2,[],DEV-4277,48.179.14.46,True,True
+TX-0574,USR-0129,2025-04-27T15:00:00,427.21,Best Buy,electronics,US,0.1283,False,2,[],DEV-4962,130.34.50.7,True,True
+TX-0575,USR-0182,2025-04-26T15:00:00,7027.56,OverseaShop,unknown,RU,0.9804,True,28,"[""unusual_location"", ""off_hours""]",DEV-8777,94.94.225.54,False,False
+TX-0576,USR-0195,2025-04-27T00:00:00,100.35,CryptoExchange,crypto,US,0.0874,False,1,[],DEV-6149,32.238.56.69,True,True
+TX-0577,USR-0022,2025-04-26T17:00:00,318.61,Unknown Vendor,unknown,US,0.1994,False,1,[],DEV-6375,127.59.197.145,True,True
+TX-0578,USR-0058,2025-04-26T19:00:00,332.6,Apple Store,digital,US,0.2436,False,4,[],DEV-7672,75.219.96.35,True,True
+TX-0579,USR-0173,2025-04-26T18:00:00,84.79,Unknown Vendor,unknown,US,0.3496,False,4,[],DEV-2723,102.224.43.61,True,True
+TX-0580,USR-0190,2025-04-27T15:00:00,183.28,CryptoExchange,crypto,US,0.2108,False,1,[],DEV-3764,17.186.101.173,True,True
+TX-0581,USR-0152,2025-04-27T12:00:00,8143.06,CryptoExchange,international,RU,0.8292,True,20,"[""mismatched_billing"", ""card_not_present"", ""off_hours""]",DEV-5472,194.204.182.243,False,True
+TX-0582,USR-0032,2025-04-26T17:00:00,129.11,LocalMart,retail,US,0.2711,False,1,[],DEV-5107,126.254.118.68,True,True
+TX-0583,USR-0174,2025-04-27T23:00:00,333.32,Walmart,grocery,US,0.2923,False,4,[],DEV-1438,249.91.195.167,True,True
+TX-0584,USR-0170,2025-04-27T15:00:00,281.78,Best Buy,electronics,US,0.0428,False,1,[],DEV-9518,197.252.238.103,True,True
+TX-0585,USR-0139,2025-04-27T06:00:00,223.16,OverseaShop,international,US,0.099,False,3,[],DEV-9955,5.16.220.60,True,True
+TX-0586,USR-0010,2025-04-27T00:00:00,144.98,OverseaShop,international,US,0.138,False,4,[],DEV-1538,46.155.84.251,True,True
+TX-0587,USR-0146,2025-04-26T21:00:00,144.04,Shell Gas,fuel,US,0.1423,False,1,[],DEV-9037,169.240.243.80,True,True
+TX-0588,USR-0158,2025-04-26T16:00:00,179.17,Amazon,e-commerce,US,0.1782,False,4,[],DEV-6779,197.145.164.31,True,True
+TX-0589,USR-0190,2025-04-27T23:00:00,25.08,Apple Store,digital,US,0.2946,False,3,[],DEV-1440,196.174.194.49,True,True
+TX-0590,USR-0170,2025-04-26T21:00:00,446.42,Unknown Vendor,unknown,US,0.1501,False,1,[],DEV-5001,64.120.159.43,True,True
+TX-0591,USR-0006,2025-04-26T04:00:00,391.68,Walmart,grocery,US,0.0489,False,2,[],DEV-9821,84.19.235.216,True,True
+TX-0592,USR-0147,2025-04-26T12:00:00,8642.27,OverseaShop,unknown,BR,0.792,True,15,"[""off_hours"", ""new_device"", ""velocity_spike""]",DEV-2601,207.250.51.105,False,False
+TX-0593,USR-0052,2025-04-26T06:00:00,79.15,Unknown Vendor,unknown,US,0.1118,False,4,[],DEV-9142,163.38.109.147,True,True
+TX-0594,USR-0160,2025-04-27T08:00:00,137.31,Amazon,e-commerce,US,0.205,False,2,[],DEV-2506,184.48.172.139,True,True
+TX-0595,USR-0089,2025-04-27T20:00:00,361.53,Apple Store,digital,US,0.1716,False,2,[],DEV-2256,167.154.153.221,True,True
+TX-0596,USR-0160,2025-04-26T06:00:00,144.44,LocalMart,retail,US,0.1509,False,3,[],DEV-9443,117.92.9.95,True,True
+TX-0597,USR-0069,2025-04-26T12:00:00,99.76,OverseaShop,international,US,0.3371,False,4,[],DEV-9728,208.222.30.102,True,True
+TX-0598,USR-0112,2025-04-27T01:00:00,70.75,OverseaShop,international,US,0.0612,False,3,[],DEV-7721,82.32.104.211,True,True
+TX-0599,USR-0104,2025-04-27T07:00:00,292.49,Best Buy,electronics,US,0.0972,False,2,[],DEV-4907,30.76.98.14,True,True
+TX-0600,USR-0109,2025-04-27T09:00:00,211.55,Best Buy,electronics,US,0.2003,False,4,[],DEV-1606,52.81.139.69,True,True
+TX-0601,USR-0165,2025-04-27T23:00:00,356.4,Best Buy,electronics,US,0.1044,False,2,[],DEV-1691,247.248.10.28,True,True
+TX-0602,USR-0094,2025-04-27T19:00:00,272.71,Unknown Vendor,unknown,US,0.3048,False,4,[],DEV-2479,102.71.120.57,True,True
+TX-0603,USR-0128,2025-04-26T12:00:00,420.16,LocalMart,retail,US,0.1875,False,3,[],DEV-2478,61.62.160.168,True,True
+TX-0604,USR-0113,2025-04-26T11:00:00,7810.82,Unknown Vendor,unknown,BR,0.9209,True,8,"[""unusual_location"", ""velocity_spike""]",DEV-7690,66.28.251.191,False,False
+TX-0605,USR-0190,2025-04-26T14:00:00,4931.23,Unknown Vendor,crypto,CN,0.7865,True,20,"[""velocity_spike"", ""mismatched_billing"", ""high_amount"", ""off_hours""]",DEV-1895,177.122.129.196,False,True
+TX-0606,USR-0100,2025-04-27T01:00:00,243.04,Walmart,grocery,US,0.0904,False,4,[],DEV-1128,233.201.130.154,True,True
+TX-0607,USR-0113,2025-04-27T19:00:00,137.35,CVS Pharmacy,pharmacy,US,0.3022,False,2,[],DEV-6196,226.208.17.140,True,True
+TX-0608,USR-0184,2025-04-27T19:00:00,214.64,OverseaShop,international,US,0.1504,False,3,[],DEV-7920,225.51.82.133,True,True
+TX-0609,USR-0117,2025-04-26T16:00:00,161.58,Walmart,grocery,US,0.2147,False,3,[],DEV-1448,196.26.94.227,True,True
+TX-0610,USR-0081,2025-04-26T07:00:00,6.37,Shell Gas,fuel,US,0.078,False,3,[],DEV-2347,29.80.127.66,True,True
+TX-0611,USR-0189,2025-04-26T10:00:00,357.73,CryptoExchange,crypto,US,0.1186,False,4,[],DEV-3187,67.88.167.144,True,True
+TX-0612,USR-0147,2025-04-27T12:00:00,189.45,Walmart,grocery,US,0.0718,False,4,[],DEV-4677,6.11.117.45,True,True
+TX-0613,USR-0103,2025-04-26T19:00:00,121.49,CVS Pharmacy,pharmacy,US,0.2996,False,1,[],DEV-8027,154.133.76.45,True,True
+TX-0614,USR-0198,2025-04-27T01:00:00,426.52,Shell Gas,fuel,US,0.0499,False,4,[],DEV-8433,212.253.60.114,True,True
+TX-0615,USR-0074,2025-04-26T03:00:00,89.79,CVS Pharmacy,pharmacy,US,0.3031,False,3,[],DEV-9096,98.66.220.105,True,True
+TX-0616,USR-0108,2025-04-26T10:00:00,447.87,CVS Pharmacy,pharmacy,US,0.1062,False,2,[],DEV-3955,105.74.14.148,True,True
+TX-0617,USR-0035,2025-04-27T08:00:00,6173.82,OverseaShop,international,CN,0.965,True,25,"[""high_amount"", ""mismatched_billing"", ""new_device""]",DEV-6296,250.203.108.196,True,True
+TX-0618,USR-0061,2025-04-27T08:00:00,47.4,Walmart,grocery,US,0.03,False,3,[],DEV-8715,233.181.23.2,True,True
+TX-0619,USR-0044,2025-04-27T08:00:00,6191.02,OverseaShop,crypto,BR,0.8017,True,9,"[""high_amount"", ""off_hours"", ""unusual_location"", ""velocity_spike""]",DEV-9253,127.173.239.67,False,True
+TX-0620,USR-0128,2025-04-26T21:00:00,120.88,Shell Gas,fuel,US,0.1165,False,2,[],DEV-5603,192.184.220.144,True,True
+TX-0621,USR-0112,2025-04-27T08:00:00,374.17,Apple Store,digital,US,0.3251,False,3,[],DEV-3703,81.251.77.225,True,True
+TX-0622,USR-0121,2025-04-27T21:00:00,71.14,CVS Pharmacy,pharmacy,US,0.0882,False,1,[],DEV-5263,42.239.223.59,True,True
+TX-0623,USR-0118,2025-04-26T17:00:00,201.48,Amazon,e-commerce,US,0.3462,False,4,[],DEV-9077,29.75.63.178,True,True
+TX-0624,USR-0135,2025-04-27T19:00:00,8353.11,OverseaShop,international,RU,0.7688,True,13,"[""card_not_present"", ""off_hours"", ""unusual_location"", ""high_amount""]",DEV-3958,107.39.126.255,False,True
+TX-0625,USR-0096,2025-04-27T23:00:00,308.18,Best Buy,electronics,US,0.2414,False,4,[],DEV-2737,215.165.78.14,True,True
+TX-0626,USR-0161,2025-04-27T19:00:00,374.66,OverseaShop,international,US,0.2342,False,4,[],DEV-5412,153.2.168.22,True,True
+TX-0627,USR-0055,2025-04-26T07:00:00,428.15,Apple Store,digital,US,0.1205,False,2,[],DEV-1797,206.144.165.28,True,True
+TX-0628,USR-0103,2025-04-26T01:00:00,248.48,Walmart,grocery,US,0.2148,False,1,[],DEV-5180,46.122.204.45,True,True
+TX-0629,USR-0166,2025-04-27T23:00:00,77.51,CVS Pharmacy,pharmacy,US,0.275,False,3,[],DEV-3525,31.152.251.221,True,True
+TX-0630,USR-0171,2025-04-26T01:00:00,407.16,Best Buy,electronics,US,0.2152,False,3,[],DEV-2574,214.188.102.250,True,True
+TX-0631,USR-0024,2025-04-26T20:00:00,217.02,CryptoExchange,crypto,US,0.2014,False,4,[],DEV-7922,208.188.95.222,True,True
+TX-0632,USR-0174,2025-04-26T08:00:00,46.36,CryptoExchange,crypto,US,0.1845,False,4,[],DEV-4673,166.79.253.42,True,True
+TX-0633,USR-0077,2025-04-27T06:00:00,199.62,OverseaShop,international,US,0.3185,False,4,[],DEV-3434,252.65.153.127,True,True
+TX-0634,USR-0170,2025-04-26T15:00:00,3370.69,Unknown Vendor,international,NG,0.7329,True,8,"[""new_device"", ""mismatched_billing"", ""high_amount"", ""card_not_present""]",DEV-5151,91.130.41.8,False,True
+TX-0635,USR-0181,2025-04-27T13:00:00,380.09,Shell Gas,fuel,US,0.0254,False,4,[],DEV-5876,81.232.230.135,True,True
+TX-0636,USR-0173,2025-04-27T03:00:00,98.93,Shell Gas,fuel,US,0.0366,False,3,[],DEV-2742,112.9.2.202,True,True
+TX-0637,USR-0169,2025-04-27T17:00:00,81.42,Amazon,e-commerce,US,0.1722,False,4,[],DEV-8974,78.184.202.154,True,True
+TX-0638,USR-0179,2025-04-27T19:00:00,65.13,Shell Gas,fuel,US,0.0749,False,1,[],DEV-4083,220.13.107.246,True,True
+TX-0639,USR-0023,2025-04-26T07:00:00,294.13,Shell Gas,fuel,US,0.1582,False,2,[],DEV-5930,198.237.75.242,True,True
+TX-0640,USR-0125,2025-04-26T21:00:00,56.82,Amazon,e-commerce,US,0.3168,False,4,[],DEV-8724,6.230.124.103,True,True
+TX-0641,USR-0003,2025-04-27T06:00:00,374.11,Apple Store,digital,US,0.1432,False,3,[],DEV-2682,162.221.212.253,True,True
+TX-0642,USR-0010,2025-04-26T01:00:00,270.15,Apple Store,digital,US,0.1985,False,3,[],DEV-8987,103.248.249.118,True,True
+TX-0643,USR-0142,2025-04-26T03:00:00,240.1,Amazon,e-commerce,US,0.1535,False,3,[],DEV-2040,69.213.242.59,True,True
+TX-0644,USR-0060,2025-04-26T17:00:00,8968.99,Unknown Vendor,unknown,BR,0.8136,True,14,"[""unusual_location"", ""new_device"", ""velocity_spike"", ""card_not_present""]",DEV-9317,57.173.239.67,True,True
+TX-0645,USR-0121,2025-04-27T00:00:00,375.72,CryptoExchange,crypto,US,0.2389,False,3,[],DEV-3654,160.106.144.44,True,True
+TX-0646,USR-0026,2025-04-26T06:00:00,62.45,OverseaShop,international,US,0.0778,False,4,[],DEV-7815,242.252.155.120,True,True
+TX-0647,USR-0092,2025-04-27T11:00:00,25.94,LocalMart,retail,US,0.0162,False,3,[],DEV-3598,45.16.32.172,True,True
+TX-0648,USR-0125,2025-04-26T21:00:00,279.82,Walmart,grocery,US,0.051,False,2,[],DEV-5224,255.174.181.23,True,True
+TX-0649,USR-0181,2025-04-26T13:00:00,403.86,Best Buy,electronics,US,0.3002,False,1,[],DEV-1826,238.224.234.56,True,True
+TX-0650,USR-0144,2025-04-27T18:00:00,276.3,Apple Store,digital,US,0.3019,False,1,[],DEV-1687,130.53.85.60,True,True
+TX-0651,USR-0094,2025-04-27T11:00:00,2166.18,OverseaShop,crypto,BR,0.7989,True,28,"[""unusual_location"", ""card_not_present""]",DEV-6482,210.70.62.103,False,False
+TX-0652,USR-0130,2025-04-28T00:00:00,376.49,CVS Pharmacy,pharmacy,US,0.171,False,3,[],DEV-3805,22.136.190.212,True,True
+TX-0653,USR-0059,2025-04-27T01:00:00,72.47,CVS Pharmacy,pharmacy,US,0.2662,False,4,[],DEV-3260,206.219.211.209,True,True
+TX-0654,USR-0114,2025-04-26T19:00:00,358.6,LocalMart,retail,US,0.133,False,1,[],DEV-3385,198.5.35.43,True,True
+TX-0655,USR-0039,2025-04-27T03:00:00,4294.36,Unknown Vendor,crypto,BR,0.9285,True,29,"[""card_not_present"", ""mismatched_billing""]",DEV-1947,251.151.214.205,True,True
+TX-0656,USR-0179,2025-04-27T05:00:00,8710.31,OverseaShop,international,CN,0.7221,True,9,"[""new_device"", ""mismatched_billing"", ""unusual_location"", ""card_not_present""]",DEV-6656,228.207.101.154,False,False
+TX-0657,USR-0024,2025-04-27T00:00:00,236.61,Shell Gas,fuel,US,0.1939,False,2,[],DEV-9383,142.159.174.81,True,True
+TX-0658,USR-0062,2025-04-27T23:00:00,401.19,Amazon,e-commerce,US,0.1936,False,3,[],DEV-5979,186.216.56.30,True,True
+TX-0659,USR-0117,2025-04-27T01:00:00,6254.81,OverseaShop,unknown,NG,0.8157,True,19,"[""off_hours"", ""card_not_present"", ""high_amount""]",DEV-6553,252.120.119.179,False,True
+TX-0660,USR-0027,2025-04-26T03:00:00,304.23,Apple Store,digital,US,0.2529,False,2,[],DEV-6371,133.98.184.232,True,True
+TX-0661,USR-0024,2025-04-27T18:00:00,321.68,Shell Gas,fuel,US,0.2917,False,1,[],DEV-2018,109.66.243.109,True,True
+TX-0662,USR-0068,2025-04-26T20:00:00,169.34,Walmart,grocery,US,0.1889,False,4,[],DEV-9172,163.216.225.250,True,True
+TX-0663,USR-0125,2025-04-26T02:00:00,371.6,CryptoExchange,crypto,US,0.0591,False,2,[],DEV-8499,34.60.108.233,True,True
+TX-0664,USR-0147,2025-04-26T18:00:00,7294.52,Unknown Vendor,international,CN,0.9749,True,18,"[""high_amount"", ""velocity_spike""]",DEV-5744,11.78.60.190,False,False
+TX-0665,USR-0013,2025-04-27T06:00:00,17.45,OverseaShop,international,US,0.0586,False,4,[],DEV-5999,228.145.110.93,True,True
+TX-0666,USR-0097,2025-04-26T01:00:00,818.15,Unknown Vendor,crypto,NG,0.8678,True,20,"[""velocity_spike"", ""off_hours"", ""new_device"", ""mismatched_billing""]",DEV-8786,214.67.70.235,True,True
+TX-0667,USR-0100,2025-04-27T15:00:00,44.75,Unknown Vendor,unknown,US,0.2224,False,4,[],DEV-4814,231.202.173.23,True,True
+TX-0668,USR-0182,2025-04-26T06:00:00,332.48,OverseaShop,international,US,0.2296,False,2,[],DEV-1406,147.158.63.43,True,True
+TX-0669,USR-0193,2025-04-27T12:00:00,246.12,Apple Store,digital,US,0.2676,False,2,[],DEV-8796,129.9.61.92,True,True
+TX-0670,USR-0022,2025-04-27T23:00:00,355.11,Best Buy,electronics,US,0.0934,False,4,[],DEV-9741,156.164.205.23,True,True
+TX-0671,USR-0136,2025-04-26T17:00:00,156.28,Amazon,e-commerce,US,0.0714,False,1,[],DEV-6199,98.131.46.58,True,True
+TX-0672,USR-0158,2025-04-27T18:00:00,2262.96,Unknown Vendor,unknown,CN,0.7589,True,14,"[""card_not_present"", ""unusual_location"", ""high_amount""]",DEV-6329,47.13.29.152,False,False
+TX-0673,USR-0014,2025-04-26T22:00:00,119.78,Unknown Vendor,unknown,US,0.3301,False,1,[],DEV-4318,62.121.252.197,True,True
+TX-0674,USR-0017,2025-04-27T17:00:00,31.98,Best Buy,electronics,US,0.168,False,4,[],DEV-8932,8.208.119.9,True,True
+TX-0675,USR-0196,2025-04-27T07:00:00,433.75,LocalMart,retail,US,0.2395,False,2,[],DEV-3057,78.208.228.42,True,True
+TX-0676,USR-0139,2025-04-26T08:00:00,95.54,LocalMart,retail,US,0.3391,False,3,[],DEV-3755,201.125.216.231,True,True
+TX-0677,USR-0168,2025-04-27T22:00:00,366.63,Amazon,e-commerce,US,0.3368,False,3,[],DEV-3742,1.30.246.139,True,True
+TX-0678,USR-0077,2025-04-26T10:00:00,8103.54,OverseaShop,unknown,CN,0.8226,True,23,"[""velocity_spike"", ""high_amount"", ""unusual_location"", ""card_not_present""]",DEV-2469,102.62.71.143,True,False
+TX-0679,USR-0193,2025-04-26T16:00:00,398.35,Unknown Vendor,unknown,US,0.3314,False,3,[],DEV-8417,70.125.164.174,True,True
+TX-0680,USR-0166,2025-04-27T11:00:00,431.75,OverseaShop,international,US,0.1217,False,2,[],DEV-1033,156.243.2.4,True,True
+TX-0681,USR-0196,2025-04-26T05:00:00,188.86,Shell Gas,fuel,US,0.3144,False,4,[],DEV-7435,138.41.39.15,True,True
+TX-0682,USR-0154,2025-04-26T06:00:00,304.15,OverseaShop,international,US,0.13,False,4,[],DEV-6864,100.90.4.63,True,True
+TX-0683,USR-0191,2025-04-26T19:00:00,421.63,Unknown Vendor,unknown,US,0.1612,False,2,[],DEV-1324,195.143.183.98,True,True
+TX-0684,USR-0060,2025-04-27T19:00:00,283.23,Apple Store,digital,US,0.2849,False,2,[],DEV-9090,248.185.18.143,True,True
+TX-0685,USR-0029,2025-04-26T17:00:00,98.04,Apple Store,digital,US,0.0767,False,4,[],DEV-5544,146.252.87.99,True,True
+TX-0686,USR-0017,2025-04-26T06:00:00,304.12,Apple Store,digital,US,0.215,False,2,[],DEV-3101,191.33.65.132,True,True
+TX-0687,USR-0175,2025-04-26T12:00:00,8464.73,Unknown Vendor,international,CN,0.9168,True,5,"[""card_not_present"", ""off_hours"", ""mismatched_billing"", ""velocity_spike""]",DEV-8437,1.218.26.165,False,True
+TX-0688,USR-0133,2025-04-27T07:00:00,307.68,Walmart,grocery,US,0.1686,False,3,[],DEV-1712,227.114.24.142,True,True
+TX-0689,USR-0086,2025-04-26T22:00:00,204.74,LocalMart,retail,US,0.0118,False,2,[],DEV-2340,226.12.115.216,True,True
+TX-0690,USR-0161,2025-04-27T20:00:00,92.61,CVS Pharmacy,pharmacy,US,0.1219,False,1,[],DEV-2584,8.245.221.12,True,True
+TX-0691,USR-0062,2025-04-26T11:00:00,379.03,Unknown Vendor,unknown,US,0.094,False,4,[],DEV-6583,214.27.170.121,True,True
+TX-0692,USR-0149,2025-04-27T20:00:00,280.71,Apple Store,digital,US,0.2698,False,4,[],DEV-3045,22.31.17.193,True,True
+TX-0693,USR-0144,2025-04-27T04:00:00,7609.02,Unknown Vendor,crypto,BR,0.7367,True,24,"[""new_device"", ""high_amount"", ""card_not_present"", ""off_hours""]",DEV-1855,76.195.205.49,False,False
+TX-0694,USR-0159,2025-04-26T10:00:00,9.72,Apple Store,digital,US,0.1405,False,4,[],DEV-2659,87.13.232.168,True,True
+TX-0695,USR-0152,2025-04-26T11:00:00,53.06,CVS Pharmacy,pharmacy,US,0.0142,False,1,[],DEV-4172,232.64.131.181,True,True
+TX-0696,USR-0036,2025-04-26T22:00:00,327.46,OverseaShop,international,US,0.1612,False,2,[],DEV-1722,16.65.159.223,True,True
+TX-0697,USR-0038,2025-04-26T16:00:00,143.48,Unknown Vendor,unknown,US,0.311,False,2,[],DEV-8692,80.175.149.188,True,True
+TX-0698,USR-0061,2025-04-28T00:00:00,265.97,LocalMart,retail,US,0.2406,False,1,[],DEV-9308,210.27.216.176,True,True
+TX-0699,USR-0088,2025-04-27T12:00:00,290.05,CVS Pharmacy,pharmacy,US,0.0784,False,1,[],DEV-4102,171.243.239.169,True,True
+TX-0700,USR-0057,2025-04-26T11:00:00,9178.66,CryptoExchange,unknown,BR,0.8863,True,8,"[""mismatched_billing"", ""high_amount"", ""new_device""]",DEV-1060,164.114.117.238,False,False
+TX-0701,USR-0048,2025-04-26T01:00:00,364.24,Unknown Vendor,unknown,US,0.1378,False,4,[],DEV-1110,93.5.37.183,True,True
+TX-0702,USR-0051,2025-04-27T23:00:00,1802.15,OverseaShop,international,RU,0.7985,True,29,"[""high_amount"", ""mismatched_billing"", ""unusual_location""]",DEV-5654,45.112.134.89,False,False
+TX-0703,USR-0006,2025-04-27T13:00:00,14.56,CVS Pharmacy,pharmacy,US,0.2966,False,1,[],DEV-3248,98.56.173.107,True,True
+TX-0704,USR-0135,2025-04-27T05:00:00,111.87,OverseaShop,international,US,0.2852,False,2,[],DEV-8106,225.33.60.73,True,True
+TX-0705,USR-0138,2025-04-27T16:00:00,2467.63,CryptoExchange,international,CN,0.8221,True,18,"[""unusual_location"", ""high_amount"", ""off_hours"", ""mismatched_billing""]",DEV-5819,203.76.167.126,False,True
+TX-0706,USR-0187,2025-04-27T16:00:00,435.93,LocalMart,retail,US,0.3112,False,2,[],DEV-2333,201.240.33.85,True,True
+TX-0707,USR-0128,2025-04-26T16:00:00,339.33,CryptoExchange,crypto,US,0.2293,False,3,[],DEV-9501,119.91.164.191,True,True
+TX-0708,USR-0149,2025-04-26T15:00:00,323.46,OverseaShop,international,US,0.1782,False,3,[],DEV-7569,164.18.106.112,True,True
+TX-0709,USR-0109,2025-04-27T12:00:00,389.11,OverseaShop,international,US,0.1446,False,3,[],DEV-7178,147.80.191.130,True,True
+TX-0710,USR-0133,2025-04-26T13:00:00,64.78,Walmart,grocery,US,0.0386,False,4,[],DEV-6760,59.21.238.172,True,True
+TX-0711,USR-0082,2025-04-26T21:00:00,213.06,OverseaShop,international,US,0.149,False,4,[],DEV-5473,98.12.91.226,True,True
+TX-0712,USR-0076,2025-04-27T10:00:00,292.18,Best Buy,electronics,US,0.1321,False,1,[],DEV-9220,132.40.141.116,True,True
+TX-0713,USR-0086,2025-04-27T18:00:00,36.75,Walmart,grocery,US,0.023,False,2,[],DEV-4221,173.168.128.154,True,True
+TX-0714,USR-0193,2025-04-26T01:00:00,89.84,Best Buy,electronics,US,0.2154,False,2,[],DEV-9898,234.133.4.153,True,True
+TX-0715,USR-0102,2025-04-27T06:00:00,7613.22,OverseaShop,international,BR,0.829,True,5,"[""card_not_present"", ""off_hours"", ""unusual_location""]",DEV-4728,59.107.242.119,False,True
+TX-0716,USR-0110,2025-04-26T19:00:00,156.59,OverseaShop,international,US,0.0392,False,2,[],DEV-7843,54.224.230.15,True,True
+TX-0717,USR-0128,2025-04-27T01:00:00,261.99,Shell Gas,fuel,US,0.0536,False,1,[],DEV-6810,87.115.214.217,True,True
+TX-0718,USR-0084,2025-04-26T05:00:00,344.46,CryptoExchange,crypto,US,0.2448,False,3,[],DEV-1380,146.16.71.78,True,True
+TX-0719,USR-0137,2025-04-27T03:00:00,6279.6,OverseaShop,crypto,UA,0.8828,True,17,"[""new_device"", ""high_amount""]",DEV-7331,49.243.55.168,False,False
+TX-0720,USR-0009,2025-04-27T05:00:00,81.28,Walmart,grocery,US,0.2395,False,2,[],DEV-9005,7.95.101.35,True,True
+TX-0721,USR-0117,2025-04-27T00:00:00,96.62,Best Buy,electronics,US,0.109,False,1,[],DEV-1941,95.5.87.167,True,True
+TX-0722,USR-0034,2025-04-26T22:00:00,2166.21,CryptoExchange,crypto,UA,0.7499,True,28,"[""new_device"", ""unusual_location""]",DEV-4369,80.221.243.81,False,True
+TX-0723,USR-0052,2025-04-26T11:00:00,228.6,CVS Pharmacy,pharmacy,US,0.2428,False,3,[],DEV-1121,254.73.228.32,True,True
+TX-0724,USR-0118,2025-04-26T23:00:00,364.37,Apple Store,digital,US,0.1888,False,4,[],DEV-8580,148.20.46.147,True,True
+TX-0725,USR-0101,2025-04-26T07:00:00,159.32,OverseaShop,international,US,0.2965,False,3,[],DEV-3869,107.127.91.221,True,True
+TX-0726,USR-0101,2025-04-26T19:00:00,410.32,CryptoExchange,crypto,US,0.0724,False,1,[],DEV-1715,62.80.140.149,True,True
+TX-0727,USR-0127,2025-04-26T06:00:00,315.63,Walmart,grocery,US,0.2556,False,2,[],DEV-7738,255.62.188.39,True,True
+TX-0728,USR-0043,2025-04-27T18:00:00,346.11,LocalMart,retail,US,0.1208,False,4,[],DEV-5141,54.22.236.13,True,True
+TX-0729,USR-0102,2025-04-27T20:00:00,174.61,OverseaShop,international,US,0.2636,False,2,[],DEV-1618,3.128.58.69,True,True
+TX-0730,USR-0183,2025-04-27T04:00:00,220.72,OverseaShop,international,US,0.0332,False,2,[],DEV-8171,36.241.142.82,True,True
+TX-0731,USR-0137,2025-04-27T14:00:00,275.11,Amazon,e-commerce,US,0.0703,False,1,[],DEV-7403,44.39.5.139,True,True
+TX-0732,USR-0173,2025-04-27T15:00:00,164.35,OverseaShop,international,US,0.0837,False,1,[],DEV-9721,56.226.24.52,True,True
+TX-0733,USR-0198,2025-04-27T00:00:00,202.57,Best Buy,electronics,US,0.2134,False,1,[],DEV-7183,197.103.127.191,True,True
+TX-0734,USR-0186,2025-04-27T09:00:00,1595.06,CryptoExchange,unknown,NG,0.8339,True,26,"[""high_amount"", ""unusual_location"", ""mismatched_billing"", ""card_not_present""]",DEV-3736,12.212.55.167,False,True
+TX-0735,USR-0031,2025-04-26T09:00:00,420.78,CVS Pharmacy,pharmacy,US,0.1443,False,4,[],DEV-4807,55.54.182.165,True,True
+TX-0736,USR-0167,2025-04-27T13:00:00,4298.61,Unknown Vendor,crypto,BR,0.8054,True,12,"[""card_not_present"", ""velocity_spike""]",DEV-7045,12.34.111.210,False,False
+TX-0737,USR-0065,2025-04-27T18:00:00,357.11,LocalMart,retail,US,0.3236,False,2,[],DEV-2552,154.166.198.68,True,True
+TX-0738,USR-0171,2025-04-27T03:00:00,287.73,Shell Gas,fuel,US,0.3105,False,3,[],DEV-8899,18.171.9.229,True,True
+TX-0739,USR-0060,2025-04-27T00:00:00,290.06,LocalMart,retail,US,0.089,False,1,[],DEV-1347,158.63.158.121,True,True
+TX-0740,USR-0036,2025-04-26T01:00:00,341.97,CryptoExchange,crypto,US,0.2207,False,1,[],DEV-7136,128.151.103.77,True,True
+TX-0741,USR-0190,2025-04-27T00:00:00,290.71,CVS Pharmacy,pharmacy,US,0.0909,False,4,[],DEV-6385,35.142.162.20,True,True
+TX-0742,USR-0059,2025-04-26T15:00:00,293.38,CryptoExchange,crypto,US,0.1081,False,1,[],DEV-6427,88.124.105.27,True,True
+TX-0743,USR-0156,2025-04-26T06:00:00,361.65,CVS Pharmacy,pharmacy,US,0.2467,False,2,[],DEV-7250,134.164.93.226,True,True
+TX-0744,USR-0014,2025-04-26T08:00:00,33.75,Amazon,e-commerce,US,0.1772,False,2,[],DEV-3318,241.104.64.46,True,True
+TX-0745,USR-0061,2025-04-27T13:00:00,249.24,Apple Store,digital,US,0.2804,False,2,[],DEV-9313,21.218.239.159,True,True
+TX-0746,USR-0078,2025-04-27T14:00:00,113.99,CVS Pharmacy,pharmacy,US,0.07,False,2,[],DEV-5675,148.229.103.139,True,True
+TX-0747,USR-0195,2025-04-26T18:00:00,9073.81,Unknown Vendor,crypto,BR,0.8171,True,19,"[""off_hours"", ""mismatched_billing"", ""new_device""]",DEV-3553,210.246.10.195,False,False
+TX-0748,USR-0144,2025-04-27T05:00:00,5473.62,CryptoExchange,crypto,RU,0.8693,True,19,"[""new_device"", ""velocity_spike"", ""mismatched_billing""]",DEV-8878,19.170.69.240,False,True
+TX-0749,USR-0126,2025-04-28T00:00:00,388.44,Amazon,e-commerce,US,0.2583,False,3,[],DEV-7628,237.212.202.191,True,True
+TX-0750,USR-0105,2025-04-27T00:00:00,141.98,OverseaShop,international,US,0.3458,False,1,[],DEV-1636,255.63.197.83,True,True
+TX-0751,USR-0131,2025-04-27T12:00:00,430.91,CryptoExchange,crypto,US,0.2722,False,3,[],DEV-9005,163.188.29.197,True,True
+TX-0752,USR-0162,2025-04-26T21:00:00,112.85,CVS Pharmacy,pharmacy,US,0.0217,False,3,[],DEV-1462,179.75.133.233,True,True
+TX-0753,USR-0004,2025-04-26T05:00:00,118.16,Shell Gas,fuel,US,0.2147,False,2,[],DEV-2912,198.47.196.203,True,True
+TX-0754,USR-0109,2025-04-26T03:00:00,438.49,Apple Store,digital,US,0.0373,False,2,[],DEV-3716,213.218.129.154,True,True
+TX-0755,USR-0037,2025-04-26T16:00:00,6528.83,OverseaShop,crypto,CN,0.8234,True,29,"[""mismatched_billing"", ""high_amount"", ""card_not_present"", ""velocity_spike""]",DEV-5407,192.107.203.157,False,False
+TX-0756,USR-0135,2025-04-26T17:00:00,48.11,Amazon,e-commerce,US,0.2731,False,4,[],DEV-7829,168.147.220.87,True,True
+TX-0757,USR-0047,2025-04-27T13:00:00,87.95,Unknown Vendor,unknown,US,0.0557,False,4,[],DEV-9234,243.56.230.108,True,True
+TX-0758,USR-0067,2025-04-27T13:00:00,31.25,CVS Pharmacy,pharmacy,US,0.0721,False,2,[],DEV-7697,113.55.85.40,True,True
+TX-0759,USR-0003,2025-04-27T06:00:00,4086.24,Unknown Vendor,international,CN,0.7947,True,12,"[""new_device"", ""card_not_present"", ""high_amount""]",DEV-2000,69.3.21.49,False,True
+TX-0760,USR-0095,2025-04-27T00:00:00,5324.64,CryptoExchange,crypto,CN,0.9798,True,29,"[""off_hours"", ""new_device"", ""velocity_spike""]",DEV-6620,81.122.184.204,False,False
+TX-0761,USR-0186,2025-04-27T02:00:00,363.79,Unknown Vendor,unknown,US,0.011,False,4,[],DEV-3275,7.62.143.127,True,True
+TX-0762,USR-0132,2025-04-27T01:00:00,280.17,OverseaShop,international,US,0.234,False,4,[],DEV-7768,170.96.1.164,True,True
+TX-0763,USR-0090,2025-04-27T23:00:00,8398.88,OverseaShop,crypto,CN,0.9818,True,12,"[""new_device"", ""mismatched_billing"", ""off_hours"", ""high_amount""]",DEV-8010,241.243.51.197,False,False
+TX-0764,USR-0033,2025-04-27T15:00:00,394.92,LocalMart,retail,US,0.2769,False,1,[],DEV-9158,204.44.154.239,True,True
+TX-0765,USR-0063,2025-04-27T14:00:00,430.0,OverseaShop,international,US,0.1739,False,2,[],DEV-4467,44.45.54.222,True,True
+TX-0766,USR-0197,2025-04-26T03:00:00,76.3,Amazon,e-commerce,US,0.3258,False,4,[],DEV-5593,57.131.243.63,True,True
+TX-0767,USR-0024,2025-04-26T06:00:00,415.62,Shell Gas,fuel,US,0.2254,False,4,[],DEV-6452,224.114.33.175,True,True
+TX-0768,USR-0060,2025-04-27T00:00:00,295.99,CryptoExchange,crypto,US,0.2769,False,4,[],DEV-4662,67.59.148.44,True,True
+TX-0769,USR-0191,2025-04-27T17:00:00,156.41,Walmart,grocery,US,0.2113,False,2,[],DEV-2902,147.188.65.160,True,True
+TX-0770,USR-0100,2025-04-27T00:00:00,332.93,Apple Store,digital,US,0.1157,False,2,[],DEV-7941,82.186.64.113,True,True
+TX-0771,USR-0038,2025-04-27T18:00:00,9.09,CryptoExchange,crypto,US,0.2998,False,3,[],DEV-5863,215.112.255.233,True,True
+TX-0772,USR-0154,2025-04-27T15:00:00,131.11,Apple Store,digital,US,0.264,False,1,[],DEV-6245,80.63.140.244,True,True
+TX-0773,USR-0016,2025-04-26T08:00:00,225.29,CVS Pharmacy,pharmacy,US,0.2494,False,4,[],DEV-6458,40.107.115.26,True,True
+TX-0774,USR-0006,2025-04-27T13:00:00,328.69,OverseaShop,international,US,0.1117,False,2,[],DEV-9977,101.172.216.242,True,True
+TX-0775,USR-0073,2025-04-27T02:00:00,179.02,CryptoExchange,crypto,US,0.1895,False,3,[],DEV-4196,180.201.49.67,True,True
+TX-0776,USR-0118,2025-04-27T04:00:00,390.31,Apple Store,digital,US,0.0284,False,3,[],DEV-3681,148.70.226.247,True,True
+TX-0777,USR-0189,2025-04-27T06:00:00,98.35,Shell Gas,fuel,US,0.2835,False,2,[],DEV-1149,93.52.75.192,True,True
+TX-0778,USR-0039,2025-04-26T21:00:00,8856.07,Unknown Vendor,unknown,BR,0.7459,True,8,"[""card_not_present"", ""velocity_spike"", ""off_hours"", ""new_device""]",DEV-7619,63.17.60.123,False,False
+TX-0779,USR-0200,2025-04-26T10:00:00,295.49,Shell Gas,fuel,US,0.1376,False,1,[],DEV-8596,222.195.140.227,True,True
+TX-0780,USR-0165,2025-04-27T01:00:00,58.4,Amazon,e-commerce,US,0.0381,False,4,[],DEV-9351,58.11.245.140,True,True
+TX-0781,USR-0166,2025-04-26T04:00:00,358.48,Walmart,grocery,US,0.0716,False,4,[],DEV-8105,77.64.50.166,True,True
+TX-0782,USR-0193,2025-04-27T20:00:00,2408.54,CryptoExchange,international,NG,0.9395,True,22,"[""new_device"", ""high_amount"", ""off_hours"", ""card_not_present""]",DEV-4399,248.60.92.92,False,False
+TX-0783,USR-0023,2025-04-27T04:00:00,22.42,Walmart,grocery,US,0.2055,False,2,[],DEV-5206,218.17.43.63,True,True
+TX-0784,USR-0169,2025-04-26T16:00:00,166.78,Best Buy,electronics,US,0.1951,False,4,[],DEV-1001,64.153.23.150,True,True
+TX-0785,USR-0134,2025-04-26T06:00:00,202.99,LocalMart,retail,US,0.2062,False,3,[],DEV-6769,156.107.50.22,True,True
+TX-0786,USR-0035,2025-04-27T09:00:00,88.69,Amazon,e-commerce,US,0.1119,False,2,[],DEV-4539,152.183.142.65,True,True
+TX-0787,USR-0174,2025-04-26T02:00:00,4471.53,CryptoExchange,international,CN,0.8685,True,10,"[""new_device"", ""high_amount"", ""velocity_spike""]",DEV-7968,241.73.104.36,False,False
+TX-0788,USR-0108,2025-04-26T08:00:00,322.93,CVS Pharmacy,pharmacy,US,0.2016,False,2,[],DEV-3514,81.222.194.13,True,True
+TX-0789,USR-0176,2025-04-26T10:00:00,39.5,CVS Pharmacy,pharmacy,US,0.0524,False,1,[],DEV-9984,105.33.168.45,True,True
+TX-0790,USR-0071,2025-04-27T01:00:00,351.24,Unknown Vendor,unknown,US,0.0598,False,2,[],DEV-1161,26.193.113.193,True,True
+TX-0791,USR-0151,2025-04-27T18:00:00,83.2,Walmart,grocery,US,0.2576,False,3,[],DEV-9021,25.178.144.138,True,True
+TX-0792,USR-0123,2025-04-26T10:00:00,8600.16,Unknown Vendor,crypto,BR,0.7661,True,30,"[""card_not_present"", ""off_hours"", ""mismatched_billing"", ""new_device""]",DEV-3090,67.4.79.64,False,False
+TX-0793,USR-0182,2025-04-27T07:00:00,413.71,Amazon,e-commerce,US,0.2273,False,3,[],DEV-5081,174.214.234.93,True,True
+TX-0794,USR-0110,2025-04-26T20:00:00,360.32,Unknown Vendor,unknown,US,0.1808,False,3,[],DEV-9529,242.117.156.44,True,True
+TX-0795,USR-0015,2025-04-27T05:00:00,7504.03,Unknown Vendor,international,NG,0.9482,True,12,"[""unusual_location"", ""off_hours""]",DEV-2385,191.146.252.5,True,False
+TX-0796,USR-0104,2025-04-26T16:00:00,218.45,Shell Gas,fuel,US,0.1851,False,1,[],DEV-1227,158.97.3.217,True,True
+TX-0797,USR-0156,2025-04-26T04:00:00,338.6,LocalMart,retail,US,0.093,False,1,[],DEV-8350,247.86.115.89,True,True
+TX-0798,USR-0109,2025-04-27T20:00:00,378.54,Unknown Vendor,unknown,US,0.1847,False,1,[],DEV-9118,98.87.191.57,True,True
+TX-0799,USR-0075,2025-04-27T03:00:00,375.12,CVS Pharmacy,pharmacy,US,0.2993,False,1,[],DEV-5901,124.150.135.109,True,True
+TX-0800,USR-0119,2025-04-28T00:00:00,180.16,Apple Store,digital,US,0.3238,False,1,[],DEV-8999,15.182.3.235,True,True
+TX-0801,USR-0103,2025-04-27T03:00:00,162.48,Best Buy,electronics,US,0.0118,False,2,[],DEV-6808,3.51.220.251,True,True
+TX-0802,USR-0032,2025-04-27T12:00:00,240.45,Walmart,grocery,US,0.3155,False,4,[],DEV-8985,2.79.128.115,True,True
+TX-0803,USR-0138,2025-04-26T18:00:00,171.57,CryptoExchange,crypto,US,0.1339,False,2,[],DEV-5415,28.224.224.82,True,True
+TX-0804,USR-0029,2025-04-27T16:00:00,337.46,Unknown Vendor,unknown,US,0.012,False,2,[],DEV-4105,73.20.68.202,True,True
+TX-0805,USR-0123,2025-04-26T22:00:00,405.94,Unknown Vendor,unknown,US,0.0645,False,2,[],DEV-5354,31.215.250.253,True,True
+TX-0806,USR-0129,2025-04-26T05:00:00,149.58,Shell Gas,fuel,US,0.2699,False,4,[],DEV-7370,34.56.55.10,True,True
+TX-0807,USR-0014,2025-04-27T16:00:00,158.13,Shell Gas,fuel,US,0.0146,False,2,[],DEV-6605,110.4.222.245,True,True
+TX-0808,USR-0159,2025-04-27T06:00:00,221.24,Best Buy,electronics,US,0.2687,False,2,[],DEV-3498,187.95.127.143,True,True
+TX-0809,USR-0051,2025-04-27T17:00:00,447.44,Best Buy,electronics,US,0.0941,False,4,[],DEV-8764,181.52.92.96,True,True
+TX-0810,USR-0071,2025-04-26T11:00:00,107.08,Shell Gas,fuel,US,0.055,False,1,[],DEV-4148,238.74.218.9,True,True
+TX-0811,USR-0135,2025-04-26T09:00:00,45.47,CVS Pharmacy,pharmacy,US,0.0273,False,4,[],DEV-6020,180.118.113.172,True,True
+TX-0812,USR-0078,2025-04-26T21:00:00,32.3,OverseaShop,international,US,0.1552,False,1,[],DEV-2803,69.186.143.179,True,True
+TX-0813,USR-0011,2025-04-26T03:00:00,114.9,CryptoExchange,crypto,US,0.3143,False,2,[],DEV-1008,14.164.108.146,True,True
+TX-0814,USR-0065,2025-04-26T18:00:00,409.27,Best Buy,electronics,US,0.0443,False,2,[],DEV-9049,94.171.155.57,True,True
+TX-0815,USR-0085,2025-04-27T18:00:00,308.92,Amazon,e-commerce,US,0.272,False,2,[],DEV-6907,190.185.190.121,True,True
+TX-0816,USR-0034,2025-04-26T07:00:00,98.46,Best Buy,electronics,US,0.1406,False,1,[],DEV-2971,11.97.98.228,True,True
+TX-0817,USR-0186,2025-04-27T18:00:00,424.11,Walmart,grocery,US,0.2205,False,3,[],DEV-8769,254.103.78.22,True,True
+TX-0818,USR-0094,2025-04-27T16:00:00,191.1,CVS Pharmacy,pharmacy,US,0.2519,False,3,[],DEV-8347,162.60.223.34,True,True
+TX-0819,USR-0043,2025-04-26T18:00:00,238.07,CryptoExchange,crypto,US,0.3338,False,1,[],DEV-5491,179.66.148.23,True,True
+TX-0820,USR-0127,2025-04-26T12:00:00,358.5,Amazon,e-commerce,US,0.2459,False,4,[],DEV-9723,223.38.84.224,True,True
+TX-0821,USR-0053,2025-04-26T16:00:00,255.31,CryptoExchange,crypto,US,0.1427,False,3,[],DEV-4015,1.81.111.4,True,True
+TX-0822,USR-0078,2025-04-26T16:00:00,229.2,OverseaShop,international,US,0.255,False,3,[],DEV-4609,76.137.60.87,True,True
+TX-0823,USR-0072,2025-04-27T10:00:00,242.44,Amazon,e-commerce,US,0.1092,False,2,[],DEV-3178,70.26.127.107,True,True
+TX-0824,USR-0084,2025-04-26T14:00:00,5.62,Walmart,grocery,US,0.1281,False,3,[],DEV-2363,243.135.68.209,True,True
+TX-0825,USR-0138,2025-04-26T09:00:00,3624.33,CryptoExchange,unknown,NG,0.7355,True,28,"[""unusual_location"", ""velocity_spike"", ""high_amount""]",DEV-2743,185.195.131.105,True,False
+TX-0826,USR-0123,2025-04-27T07:00:00,5860.48,Unknown Vendor,crypto,BR,0.9381,True,12,"[""card_not_present"", ""new_device"", ""velocity_spike"", ""unusual_location""]",DEV-2535,127.92.235.94,True,False
+TX-0827,USR-0176,2025-04-26T12:00:00,9007.19,Unknown Vendor,crypto,CN,0.7687,True,10,"[""mismatched_billing"", ""new_device""]",DEV-4077,18.73.36.218,False,True
+TX-0828,USR-0155,2025-04-26T23:00:00,327.32,Walmart,grocery,US,0.0567,False,1,[],DEV-2633,97.196.10.56,True,True
+TX-0829,USR-0028,2025-04-28T00:00:00,1949.96,Unknown Vendor,international,CN,0.9279,True,24,"[""mismatched_billing"", ""high_amount""]",DEV-9886,189.173.43.103,False,True
+TX-0830,USR-0015,2025-04-26T20:00:00,141.79,Shell Gas,fuel,US,0.1728,False,2,[],DEV-9905,178.136.63.10,True,True
+TX-0831,USR-0037,2025-04-27T22:00:00,247.37,Walmart,grocery,US,0.0449,False,4,[],DEV-1019,234.114.12.116,True,True
+TX-0832,USR-0176,2025-04-26T21:00:00,70.58,CryptoExchange,crypto,US,0.2328,False,2,[],DEV-7303,176.57.251.86,True,True
+TX-0833,USR-0020,2025-04-27T17:00:00,50.27,CVS Pharmacy,pharmacy,US,0.335,False,3,[],DEV-6467,31.184.43.22,True,True
+TX-0834,USR-0174,2025-04-26T10:00:00,84.24,Shell Gas,fuel,US,0.1904,False,2,[],DEV-7967,39.154.146.178,True,True
+TX-0835,USR-0183,2025-04-27T18:00:00,412.72,Best Buy,electronics,US,0.235,False,3,[],DEV-2251,202.1.76.75,True,True
+TX-0836,USR-0018,2025-04-27T04:00:00,178.82,Shell Gas,fuel,US,0.2553,False,4,[],DEV-2854,148.218.142.74,True,True
+TX-0837,USR-0091,2025-04-27T19:00:00,447.67,Unknown Vendor,unknown,US,0.0718,False,4,[],DEV-6231,127.217.246.211,True,True
+TX-0838,USR-0099,2025-04-26T10:00:00,66.51,Unknown Vendor,unknown,US,0.331,False,2,[],DEV-7859,141.254.252.117,True,True
+TX-0839,USR-0180,2025-04-27T00:00:00,263.53,Walmart,grocery,US,0.1534,False,2,[],DEV-2429,61.185.1.104,True,True
+TX-0840,USR-0016,2025-04-27T23:00:00,253.48,Unknown Vendor,unknown,US,0.3356,False,1,[],DEV-6723,93.71.150.235,True,True
+TX-0841,USR-0054,2025-04-27T15:00:00,437.46,LocalMart,retail,US,0.3204,False,2,[],DEV-4679,15.70.60.73,True,True
+TX-0842,USR-0008,2025-04-27T00:00:00,6856.27,OverseaShop,unknown,NG,0.8347,True,26,"[""high_amount"", ""new_device"", ""off_hours"", ""unusual_location""]",DEV-3406,94.72.40.125,False,False
+TX-0843,USR-0192,2025-04-26T22:00:00,345.61,Shell Gas,fuel,US,0.1697,False,2,[],DEV-9641,179.153.240.210,True,True
+TX-0844,USR-0074,2025-04-26T02:00:00,202.57,Unknown Vendor,unknown,US,0.2292,False,1,[],DEV-2822,40.30.16.88,True,True
+TX-0845,USR-0142,2025-04-26T16:00:00,9.84,Shell Gas,fuel,US,0.2931,False,4,[],DEV-5227,236.156.116.216,True,True
+TX-0846,USR-0191,2025-04-27T14:00:00,438.04,Best Buy,electronics,US,0.1873,False,2,[],DEV-4471,103.28.112.200,True,True
+TX-0847,USR-0123,2025-04-27T13:00:00,274.26,LocalMart,retail,US,0.0363,False,4,[],DEV-6131,168.207.194.84,True,True
+TX-0848,USR-0027,2025-04-27T21:00:00,292.76,Unknown Vendor,unknown,US,0.0762,False,1,[],DEV-2274,93.171.14.122,True,True
+TX-0849,USR-0194,2025-04-27T06:00:00,246.0,Shell Gas,fuel,US,0.0322,False,1,[],DEV-6064,49.103.16.123,True,True
+TX-0850,USR-0092,2025-04-27T07:00:00,9296.97,CryptoExchange,unknown,UA,0.8725,True,6,"[""high_amount"", ""velocity_spike"", ""mismatched_billing""]",DEV-5626,246.203.99.161,True,True
+TX-0851,USR-0129,2025-04-27T16:00:00,152.44,Walmart,grocery,US,0.3148,False,1,[],DEV-3460,7.195.244.19,True,True
+TX-0852,USR-0184,2025-04-27T06:00:00,72.43,Shell Gas,fuel,US,0.1675,False,1,[],DEV-4794,227.110.72.82,True,True
+TX-0853,USR-0115,2025-04-26T16:00:00,446.56,LocalMart,retail,US,0.217,False,3,[],DEV-3149,87.148.184.220,True,True
+TX-0854,USR-0040,2025-04-27T22:00:00,111.4,CryptoExchange,crypto,US,0.349,False,1,[],DEV-9151,25.7.73.158,True,True
+TX-0855,USR-0023,2025-04-26T13:00:00,5140.54,CryptoExchange,unknown,RU,0.8428,True,7,"[""off_hours"", ""velocity_spike"", ""card_not_present""]",DEV-2165,46.235.132.242,True,True
+TX-0856,USR-0011,2025-04-26T20:00:00,423.22,Shell Gas,fuel,US,0.3404,False,4,[],DEV-6955,220.146.205.209,True,True
+TX-0857,USR-0096,2025-04-26T09:00:00,201.17,Shell Gas,fuel,US,0.1842,False,3,[],DEV-2367,175.211.230.134,True,True
+TX-0858,USR-0180,2025-04-26T05:00:00,281.17,Amazon,e-commerce,US,0.2289,False,2,[],DEV-1130,40.53.148.192,True,True
+TX-0859,USR-0119,2025-04-27T14:00:00,182.68,Apple Store,digital,US,0.0348,False,4,[],DEV-2531,90.238.239.238,True,True
+TX-0860,USR-0197,2025-04-27T18:00:00,85.22,Walmart,grocery,US,0.0468,False,4,[],DEV-8096,52.205.168.33,True,True
+TX-0861,USR-0030,2025-04-27T04:00:00,448.42,Unknown Vendor,unknown,US,0.1753,False,4,[],DEV-5560,117.19.79.240,True,True
+TX-0862,USR-0016,2025-04-27T15:00:00,147.48,CVS Pharmacy,pharmacy,US,0.0206,False,4,[],DEV-6922,203.220.242.109,True,True
+TX-0863,USR-0070,2025-04-27T21:00:00,391.27,CVS Pharmacy,pharmacy,US,0.3339,False,4,[],DEV-5129,163.90.42.72,True,True
+TX-0864,USR-0110,2025-04-27T20:00:00,4324.1,CryptoExchange,international,BR,0.8006,True,11,"[""velocity_spike"", ""unusual_location"", ""high_amount"", ""off_hours""]",DEV-6603,247.152.84.101,False,False
+TX-0865,USR-0091,2025-04-26T18:00:00,311.53,LocalMart,retail,US,0.0646,False,4,[],DEV-7375,211.5.101.39,True,True
+TX-0866,USR-0004,2025-04-26T02:00:00,279.35,Apple Store,digital,US,0.1201,False,3,[],DEV-3465,230.234.75.255,True,True
+TX-0867,USR-0134,2025-04-27T04:00:00,357.45,Walmart,grocery,US,0.2391,False,3,[],DEV-1060,253.230.64.230,True,True
+TX-0868,USR-0056,2025-04-26T08:00:00,1647.78,CryptoExchange,international,RU,0.779,True,22,"[""off_hours"", ""new_device""]",DEV-6703,54.97.7.189,True,False
+TX-0869,USR-0167,2025-04-27T05:00:00,369.48,LocalMart,retail,US,0.0524,False,4,[],DEV-8471,106.210.180.180,True,True
+TX-0870,USR-0046,2025-04-26T14:00:00,237.81,CryptoExchange,crypto,US,0.2701,False,1,[],DEV-8517,110.191.90.83,True,True
+TX-0871,USR-0163,2025-04-26T14:00:00,174.8,CryptoExchange,crypto,US,0.2973,False,4,[],DEV-5640,180.50.44.53,True,True
+TX-0872,USR-0192,2025-04-27T19:00:00,279.24,Amazon,e-commerce,US,0.1498,False,4,[],DEV-9924,26.227.16.148,True,True
+TX-0873,USR-0030,2025-04-26T22:00:00,104.18,CVS Pharmacy,pharmacy,US,0.1646,False,4,[],DEV-4204,220.240.63.179,True,True
+TX-0874,USR-0002,2025-04-26T19:00:00,409.06,CryptoExchange,crypto,US,0.2293,False,4,[],DEV-7138,201.114.145.137,True,True
+TX-0875,USR-0173,2025-04-26T06:00:00,141.79,Best Buy,electronics,US,0.3169,False,4,[],DEV-4957,2.212.16.7,True,True
+TX-0876,USR-0062,2025-04-27T23:00:00,7677.44,OverseaShop,international,UA,0.947,True,15,"[""unusual_location"", ""off_hours"", ""new_device""]",DEV-7412,50.201.26.219,False,True
+TX-0877,USR-0112,2025-04-26T02:00:00,184.39,Shell Gas,fuel,US,0.1182,False,2,[],DEV-4784,26.64.60.200,True,True
+TX-0878,USR-0053,2025-04-26T08:00:00,377.62,Best Buy,electronics,US,0.0641,False,3,[],DEV-2527,24.13.223.5,True,True
+TX-0879,USR-0147,2025-04-26T08:00:00,73.11,Apple Store,digital,US,0.2202,False,1,[],DEV-7265,7.66.232.183,True,True
+TX-0880,USR-0138,2025-04-27T13:00:00,295.37,CVS Pharmacy,pharmacy,US,0.0854,False,2,[],DEV-5018,186.193.133.26,True,True
+TX-0881,USR-0029,2025-04-27T07:00:00,421.06,Walmart,grocery,US,0.2233,False,1,[],DEV-8522,238.62.54.72,True,True
+TX-0882,USR-0093,2025-04-27T06:00:00,403.1,Best Buy,electronics,US,0.0415,False,4,[],DEV-4407,101.51.251.11,True,True
+TX-0883,USR-0047,2025-04-26T22:00:00,5032.7,OverseaShop,crypto,RU,0.8889,True,17,"[""card_not_present"", ""new_device"", ""unusual_location""]",DEV-5894,3.91.16.60,True,True
+TX-0884,USR-0032,2025-04-26T18:00:00,272.0,Apple Store,digital,US,0.0117,False,3,[],DEV-4159,156.15.11.78,True,True
+TX-0885,USR-0036,2025-04-27T11:00:00,56.08,Unknown Vendor,unknown,US,0.0838,False,3,[],DEV-4600,22.64.137.140,True,True
+TX-0886,USR-0120,2025-04-26T18:00:00,429.19,CVS Pharmacy,pharmacy,US,0.1285,False,3,[],DEV-9123,112.204.98.128,True,True
+TX-0887,USR-0101,2025-04-27T13:00:00,310.74,CVS Pharmacy,pharmacy,US,0.3117,False,3,[],DEV-2685,150.159.84.105,True,True
+TX-0888,USR-0052,2025-04-26T02:00:00,4571.2,OverseaShop,crypto,UA,0.8405,True,15,"[""high_amount"", ""off_hours"", ""new_device"", ""card_not_present""]",DEV-6782,96.32.230.85,True,True
+TX-0889,USR-0102,2025-04-27T08:00:00,187.36,Apple Store,digital,US,0.2153,False,3,[],DEV-1490,30.92.165.219,True,True
+TX-0890,USR-0096,2025-04-27T13:00:00,114.17,Unknown Vendor,unknown,US,0.0832,False,3,[],DEV-3376,200.160.62.4,True,True
+TX-0891,USR-0155,2025-04-27T04:00:00,7036.18,CryptoExchange,unknown,UA,0.7777,True,22,"[""new_device"", ""velocity_spike""]",DEV-4476,135.111.52.142,True,True
+TX-0892,USR-0082,2025-04-26T06:00:00,260.41,Walmart,grocery,US,0.2297,False,4,[],DEV-6244,51.100.25.252,True,True
+TX-0893,USR-0116,2025-04-26T17:00:00,445.67,Amazon,e-commerce,US,0.1532,False,1,[],DEV-3803,154.167.196.121,True,True
+TX-0894,USR-0119,2025-04-26T12:00:00,131.84,Amazon,e-commerce,US,0.2288,False,1,[],DEV-5659,34.206.18.20,True,True
+TX-0895,USR-0186,2025-04-27T03:00:00,35.91,Amazon,e-commerce,US,0.0423,False,4,[],DEV-5931,71.162.177.204,True,True
+TX-0896,USR-0101,2025-04-27T19:00:00,349.7,LocalMart,retail,US,0.1779,False,1,[],DEV-5889,179.232.252.62,True,True
+TX-0897,USR-0036,2025-04-27T01:00:00,50.72,Apple Store,digital,US,0.0862,False,1,[],DEV-2722,255.165.223.115,True,True
+TX-0898,USR-0138,2025-04-27T14:00:00,90.07,Walmart,grocery,US,0.3168,False,3,[],DEV-1080,240.26.132.22,True,True
+TX-0899,USR-0177,2025-04-27T17:00:00,426.48,Amazon,e-commerce,US,0.0355,False,3,[],DEV-7218,70.87.70.235,True,True
+TX-0900,USR-0164,2025-04-27T17:00:00,147.1,Shell Gas,fuel,US,0.0603,False,4,[],DEV-8320,172.62.123.244,True,True
+TX-0901,USR-0058,2025-04-26T06:00:00,439.48,OverseaShop,international,US,0.1194,False,4,[],DEV-2504,68.151.42.180,True,True
+TX-0902,USR-0178,2025-04-26T13:00:00,298.47,CVS Pharmacy,pharmacy,US,0.26,False,2,[],DEV-2278,20.253.30.108,True,True
+TX-0903,USR-0027,2025-04-28T00:00:00,213.33,CVS Pharmacy,pharmacy,US,0.1409,False,4,[],DEV-6577,54.160.159.232,True,True
+TX-0904,USR-0057,2025-04-26T07:00:00,382.27,Shell Gas,fuel,US,0.0459,False,2,[],DEV-6957,99.231.103.204,True,True
+TX-0905,USR-0148,2025-04-27T12:00:00,128.64,Walmart,grocery,US,0.0658,False,3,[],DEV-2672,38.236.54.56,True,True
+TX-0906,USR-0122,2025-04-27T09:00:00,402.87,Amazon,e-commerce,US,0.0736,False,1,[],DEV-9698,116.180.135.60,True,True
+TX-0907,USR-0095,2025-04-26T13:00:00,3883.51,OverseaShop,crypto,BR,0.7773,True,21,"[""high_amount"", ""new_device"", ""velocity_spike""]",DEV-2602,13.195.216.99,False,False
+TX-0908,USR-0014,2025-04-26T10:00:00,5407.2,Unknown Vendor,international,BR,0.8533,True,6,"[""unusual_location"", ""high_amount"", ""mismatched_billing"", ""card_not_present""]",DEV-1584,148.136.122.33,False,False
+TX-0909,USR-0127,2025-04-26T09:00:00,179.4,CryptoExchange,crypto,US,0.0444,False,3,[],DEV-4370,44.104.177.147,True,True
+TX-0910,USR-0129,2025-04-26T03:00:00,133.15,Apple Store,digital,US,0.0111,False,2,[],DEV-8811,190.156.122.87,True,True
+TX-0911,USR-0037,2025-04-27T04:00:00,79.16,Walmart,grocery,US,0.1229,False,4,[],DEV-1208,171.242.219.171,True,True
+TX-0912,USR-0174,2025-04-27T23:00:00,438.6,Shell Gas,fuel,US,0.3096,False,2,[],DEV-1159,153.180.242.0,True,True
+TX-0913,USR-0146,2025-04-26T17:00:00,215.29,CVS Pharmacy,pharmacy,US,0.0254,False,1,[],DEV-5762,214.116.85.75,True,True
+TX-0914,USR-0094,2025-04-27T18:00:00,3450.04,CryptoExchange,international,BR,0.9188,True,16,"[""velocity_spike"", ""card_not_present"", ""new_device"", ""mismatched_billing""]",DEV-8516,4.180.154.170,True,True
+TX-0915,USR-0038,2025-04-26T10:00:00,55.18,OverseaShop,international,US,0.2432,False,1,[],DEV-7722,220.112.72.182,True,True
+TX-0916,USR-0093,2025-04-26T17:00:00,113.74,Amazon,e-commerce,US,0.2619,False,4,[],DEV-4380,191.45.99.193,True,True
+TX-0917,USR-0135,2025-04-26T08:00:00,434.63,Walmart,grocery,US,0.3082,False,4,[],DEV-3866,68.178.169.200,True,True
+TX-0918,USR-0011,2025-04-26T11:00:00,425.64,CryptoExchange,crypto,US,0.1039,False,2,[],DEV-9520,180.175.62.221,True,True
+TX-0919,USR-0029,2025-04-26T19:00:00,435.83,Apple Store,digital,US,0.2794,False,3,[],DEV-1136,128.75.238.76,True,True
+TX-0920,USR-0125,2025-04-26T15:00:00,282.59,Best Buy,electronics,US,0.2359,False,3,[],DEV-5722,17.150.7.232,True,True
+TX-0921,USR-0126,2025-04-27T22:00:00,130.94,CVS Pharmacy,pharmacy,US,0.2116,False,1,[],DEV-6010,2.220.180.0,True,True
+TX-0922,USR-0023,2025-04-27T21:00:00,66.28,Best Buy,electronics,US,0.3088,False,2,[],DEV-5434,37.100.221.41,True,True
+TX-0923,USR-0174,2025-04-27T06:00:00,19.3,CVS Pharmacy,pharmacy,US,0.3272,False,2,[],DEV-7328,109.204.50.133,True,True
+TX-0924,USR-0149,2025-04-27T05:00:00,143.28,Apple Store,digital,US,0.2017,False,3,[],DEV-3280,175.102.128.69,True,True
+TX-0925,USR-0146,2025-04-26T22:00:00,93.79,LocalMart,retail,US,0.1137,False,3,[],DEV-8555,140.93.192.223,True,True
+TX-0926,USR-0120,2025-04-27T18:00:00,239.32,Shell Gas,fuel,US,0.246,False,3,[],DEV-6803,110.238.215.210,True,True
+TX-0927,USR-0023,2025-04-26T19:00:00,411.09,Amazon,e-commerce,US,0.019,False,4,[],DEV-3303,158.154.124.191,True,True
+TX-0928,USR-0014,2025-04-27T16:00:00,246.75,Apple Store,digital,US,0.2023,False,3,[],DEV-7433,33.206.3.236,True,True
+TX-0929,USR-0167,2025-04-26T15:00:00,378.44,OverseaShop,international,US,0.0388,False,3,[],DEV-2753,86.49.148.246,True,True
+TX-0930,USR-0180,2025-04-26T04:00:00,389.62,Unknown Vendor,unknown,US,0.0513,False,1,[],DEV-4359,133.73.253.69,True,True
+TX-0931,USR-0125,2025-04-27T10:00:00,138.9,Shell Gas,fuel,US,0.1157,False,1,[],DEV-4288,30.34.0.78,True,True
+TX-0932,USR-0122,2025-04-26T10:00:00,236.32,Walmart,grocery,US,0.0941,False,1,[],DEV-1403,214.227.200.28,True,True
+TX-0933,USR-0140,2025-04-27T17:00:00,185.03,Best Buy,electronics,US,0.3441,False,2,[],DEV-5264,211.224.63.221,True,True
+TX-0934,USR-0044,2025-04-27T15:00:00,87.24,Amazon,e-commerce,US,0.2883,False,2,[],DEV-9380,190.102.243.245,True,True
+TX-0935,USR-0095,2025-04-27T06:00:00,302.05,Best Buy,electronics,US,0.3361,False,4,[],DEV-5508,101.197.54.237,True,True
+TX-0936,USR-0145,2025-04-26T22:00:00,70.93,CryptoExchange,crypto,US,0.1064,False,1,[],DEV-7380,3.155.17.227,True,True
+TX-0937,USR-0071,2025-04-27T22:00:00,433.44,Unknown Vendor,unknown,US,0.1691,False,4,[],DEV-1149,252.81.183.107,True,True
+TX-0938,USR-0091,2025-04-27T02:00:00,178.83,LocalMart,retail,US,0.0313,False,2,[],DEV-6558,118.71.142.155,True,True
+TX-0939,USR-0121,2025-04-26T23:00:00,412.69,Walmart,grocery,US,0.2293,False,4,[],DEV-3955,148.132.66.165,True,True
+TX-0940,USR-0018,2025-04-26T11:00:00,159.9,Apple Store,digital,US,0.2199,False,4,[],DEV-1736,8.81.118.49,True,True
+TX-0941,USR-0195,2025-04-26T06:00:00,227.25,Walmart,grocery,US,0.241,False,3,[],DEV-4793,252.121.53.89,True,True
+TX-0942,USR-0016,2025-04-26T02:00:00,341.34,CryptoExchange,crypto,US,0.1528,False,1,[],DEV-5103,30.19.37.226,True,True
+TX-0943,USR-0083,2025-04-27T01:00:00,285.93,Apple Store,digital,US,0.02,False,2,[],DEV-2763,179.230.193.68,True,True
+TX-0944,USR-0113,2025-04-26T08:00:00,252.63,Apple Store,digital,US,0.0765,False,4,[],DEV-5687,58.103.82.222,True,True
+TX-0945,USR-0053,2025-04-26T15:00:00,43.28,CVS Pharmacy,pharmacy,US,0.0182,False,1,[],DEV-1544,208.71.2.184,True,True
+TX-0946,USR-0175,2025-04-26T22:00:00,248.23,Apple Store,digital,US,0.0345,False,2,[],DEV-9653,128.97.106.242,True,True
+TX-0947,USR-0018,2025-04-26T16:00:00,163.64,Unknown Vendor,unknown,US,0.3159,False,2,[],DEV-8190,110.192.36.40,True,True
+TX-0948,USR-0065,2025-04-27T16:00:00,3394.57,Unknown Vendor,international,RU,0.7518,True,22,"[""high_amount"", ""unusual_location"", ""velocity_spike""]",DEV-7396,181.183.34.80,True,False
+TX-0949,USR-0103,2025-04-26T12:00:00,384.67,CVS Pharmacy,pharmacy,US,0.3268,False,3,[],DEV-1928,140.56.241.134,True,True
+TX-0950,USR-0086,2025-04-26T07:00:00,19.36,Amazon,e-commerce,US,0.1533,False,2,[],DEV-1973,36.104.168.31,True,True
+TX-0951,USR-0089,2025-04-27T09:00:00,37.45,OverseaShop,international,US,0.3323,False,1,[],DEV-2159,244.213.41.245,True,True
+TX-0952,USR-0130,2025-04-27T16:00:00,326.88,Best Buy,electronics,US,0.0454,False,4,[],DEV-4690,167.179.220.244,True,True
+TX-0953,USR-0137,2025-04-27T05:00:00,14.54,CVS Pharmacy,pharmacy,US,0.0288,False,2,[],DEV-7215,175.9.246.26,True,True
+TX-0954,USR-0141,2025-04-27T00:00:00,314.47,CryptoExchange,crypto,US,0.1561,False,4,[],DEV-3257,30.224.60.188,True,True
+TX-0955,USR-0192,2025-04-27T02:00:00,3785.19,Unknown Vendor,unknown,RU,0.9679,True,23,"[""unusual_location"", ""new_device""]",DEV-9785,146.23.7.127,True,False
+TX-0956,USR-0155,2025-04-27T16:00:00,85.36,OverseaShop,international,US,0.0249,False,3,[],DEV-5001,75.66.203.245,True,True
+TX-0957,USR-0127,2025-04-26T06:00:00,297.18,Walmart,grocery,US,0.036,False,2,[],DEV-6848,230.112.227.154,True,True
+TX-0958,USR-0082,2025-04-27T01:00:00,135.24,LocalMart,retail,US,0.2322,False,3,[],DEV-9870,129.53.27.177,True,True
+TX-0959,USR-0134,2025-04-26T22:00:00,221.36,Apple Store,digital,US,0.0367,False,2,[],DEV-4777,79.107.62.190,True,True
+TX-0960,USR-0167,2025-04-26T02:00:00,20.96,Shell Gas,fuel,US,0.0899,False,4,[],DEV-8434,244.58.10.255,True,True
+TX-0961,USR-0016,2025-04-27T22:00:00,128.7,Best Buy,electronics,US,0.1406,False,1,[],DEV-5572,219.196.253.9,True,True
+TX-0962,USR-0048,2025-04-27T00:00:00,202.59,CryptoExchange,crypto,US,0.0863,False,4,[],DEV-8062,137.26.156.16,True,True
+TX-0963,USR-0068,2025-04-26T14:00:00,422.06,Unknown Vendor,unknown,US,0.3194,False,3,[],DEV-4547,194.14.174.222,True,True
+TX-0964,USR-0137,2025-04-26T21:00:00,364.29,Amazon,e-commerce,US,0.1981,False,3,[],DEV-8594,109.133.83.195,True,True
+TX-0965,USR-0010,2025-04-26T19:00:00,1947.29,Unknown Vendor,unknown,CN,0.7241,True,29,"[""velocity_spike"", ""mismatched_billing"", ""off_hours"", ""new_device""]",DEV-5493,93.137.128.6,False,False
+TX-0966,USR-0113,2025-04-27T04:00:00,382.18,Best Buy,electronics,US,0.1609,False,1,[],DEV-1145,120.18.183.245,True,True
+TX-0967,USR-0071,2025-04-26T08:00:00,101.94,LocalMart,retail,US,0.0299,False,1,[],DEV-6145,245.32.225.92,True,True
+TX-0968,USR-0162,2025-04-27T08:00:00,120.5,Best Buy,electronics,US,0.1783,False,2,[],DEV-3858,38.25.119.58,True,True
+TX-0969,USR-0149,2025-04-26T07:00:00,86.99,Amazon,e-commerce,US,0.1823,False,4,[],DEV-6199,11.116.31.132,True,True
+TX-0970,USR-0139,2025-04-27T08:00:00,306.88,Amazon,e-commerce,US,0.3015,False,3,[],DEV-1732,154.120.179.55,True,True
+TX-0971,USR-0019,2025-04-27T20:00:00,4661.17,Unknown Vendor,crypto,RU,0.858,True,23,"[""mismatched_billing"", ""card_not_present"", ""new_device""]",DEV-7987,225.144.73.12,False,True
+TX-0972,USR-0160,2025-04-27T03:00:00,404.34,CryptoExchange,crypto,US,0.1374,False,3,[],DEV-1510,42.188.22.148,True,True
+TX-0973,USR-0131,2025-04-27T15:00:00,16.36,Apple Store,digital,US,0.2171,False,3,[],DEV-9326,201.176.110.193,True,True
+TX-0974,USR-0020,2025-04-26T11:00:00,297.39,Amazon,e-commerce,US,0.061,False,1,[],DEV-4679,145.214.62.26,True,True
+TX-0975,USR-0197,2025-04-26T10:00:00,6535.02,CryptoExchange,unknown,CN,0.8605,True,23,"[""unusual_location"", ""velocity_spike"", ""mismatched_billing""]",DEV-6930,60.233.161.59,False,False
+TX-0976,USR-0093,2025-04-26T22:00:00,40.46,Unknown Vendor,unknown,US,0.2006,False,1,[],DEV-8932,155.117.229.214,True,True
+TX-0977,USR-0199,2025-04-27T10:00:00,373.38,Apple Store,digital,US,0.3455,False,2,[],DEV-7678,173.70.133.146,True,True
+TX-0978,USR-0148,2025-04-27T03:00:00,57.49,Unknown Vendor,unknown,US,0.1489,False,2,[],DEV-9096,162.101.92.232,True,True
+TX-0979,USR-0111,2025-04-28T00:00:00,1850.86,OverseaShop,crypto,UA,0.7911,True,28,"[""unusual_location"", ""high_amount""]",DEV-1392,177.85.37.67,False,False
+TX-0980,USR-0183,2025-04-27T00:00:00,162.69,CryptoExchange,crypto,US,0.1468,False,2,[],DEV-5806,31.172.172.55,True,True
+TX-0981,USR-0105,2025-04-26T02:00:00,37.82,Amazon,e-commerce,US,0.323,False,4,[],DEV-8368,190.223.148.244,True,True
+TX-0982,USR-0039,2025-04-26T04:00:00,331.38,Shell Gas,fuel,US,0.2561,False,1,[],DEV-1127,152.189.232.194,True,True
+TX-0983,USR-0133,2025-04-27T04:00:00,2337.48,Unknown Vendor,unknown,CN,0.9151,True,14,"[""velocity_spike"", ""high_amount"", ""off_hours""]",DEV-9604,149.218.146.165,False,True
+TX-0984,USR-0073,2025-04-27T15:00:00,7881.69,CryptoExchange,international,RU,0.9183,True,13,"[""off_hours"", ""velocity_spike"", ""high_amount"", ""card_not_present""]",DEV-3713,31.147.140.249,False,True
+TX-0985,USR-0171,2025-04-27T06:00:00,445.02,Best Buy,electronics,US,0.2662,False,2,[],DEV-5565,37.49.105.86,True,True
+TX-0986,USR-0002,2025-04-27T23:00:00,406.63,Apple Store,digital,US,0.3364,False,2,[],DEV-9001,214.13.189.104,True,True
+TX-0987,USR-0127,2025-04-27T06:00:00,4510.57,CryptoExchange,crypto,RU,0.8401,True,8,"[""card_not_present"", ""high_amount"", ""new_device"", ""off_hours""]",DEV-5309,23.70.142.59,True,True
+TX-0988,USR-0071,2025-04-26T01:00:00,328.68,CVS Pharmacy,pharmacy,US,0.1212,False,3,[],DEV-8429,162.37.161.19,True,True
+TX-0989,USR-0049,2025-04-26T21:00:00,419.9,Walmart,grocery,US,0.28,False,3,[],DEV-1583,243.4.125.70,True,True
+TX-0990,USR-0068,2025-04-26T11:00:00,393.09,CryptoExchange,crypto,US,0.0849,False,2,[],DEV-8702,39.248.95.254,True,True
+TX-0991,USR-0126,2025-04-27T06:00:00,2527.58,OverseaShop,international,UA,0.9565,True,11,"[""new_device"", ""high_amount""]",DEV-4416,182.91.19.214,False,True
+TX-0992,USR-0077,2025-04-26T08:00:00,109.45,Apple Store,digital,US,0.1286,False,2,[],DEV-4799,225.149.248.250,True,True
+TX-0993,USR-0064,2025-04-26T08:00:00,6001.23,Unknown Vendor,unknown,CN,0.8667,True,8,"[""new_device"", ""mismatched_billing"", ""velocity_spike""]",DEV-7960,30.90.237.163,False,False
+TX-0994,USR-0154,2025-04-26T23:00:00,349.29,Shell Gas,fuel,US,0.1745,False,4,[],DEV-7750,176.120.14.148,True,True
+TX-0995,USR-0106,2025-04-27T07:00:00,2671.42,Unknown Vendor,international,BR,0.9498,True,29,"[""velocity_spike"", ""card_not_present"", ""mismatched_billing""]",DEV-7412,208.226.217.204,False,False
+TX-0996,USR-0115,2025-04-26T17:00:00,156.23,CVS Pharmacy,pharmacy,US,0.2883,False,3,[],DEV-7714,57.85.105.56,True,True
+TX-0997,USR-0185,2025-04-26T09:00:00,151.71,Apple Store,digital,US,0.2157,False,1,[],DEV-1345,206.194.46.170,True,True
+TX-0998,USR-0093,2025-04-27T02:00:00,33.24,LocalMart,retail,US,0.0267,False,2,[],DEV-9773,51.80.202.117,True,True
+TX-0999,USR-0142,2025-04-27T06:00:00,410.24,Shell Gas,fuel,US,0.1227,False,2,[],DEV-5074,241.6.18.10,True,True
+TX-1000,USR-0041,2025-04-26T15:00:00,228.17,Walmart,grocery,US,0.2791,False,1,[],DEV-5638,78.12.117.126,True,True

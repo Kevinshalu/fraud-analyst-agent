@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "label": "Top 5 highest-risk flagged transactions",
+    "manual_ms": 3.5,
+    "agent_ms": 3202.9,
+    "overhead_ms": 3199.4,
+    "agent_answer_preview": "Here are the top 5 highest-risk flagged transactions:\n\n1. **Transaction ID: TX-0225**\n   - Amount: $3,390.07\n   - Countr\u2026",
+    "manual_answer_preview": "[{'transaction_id': 'TX-0225', 'risk_score': 0.9898, 'amount': 3390.07, 'country': 'BR'}, {'transaction_id': 'TX-0197', \u2026"
+  },
+  {
+    "id": 2,
+    "label": "Single transaction detail (TX-0007)",
+    "manual_ms": 2.5,
+    "agent_ms": 3127.9,
+    "overhead_ms": 3125.4,
+    "agent_answer_preview": "Here are the full details for transaction ID TX-0007:\n\n- **User ID:** USR-0103\n- **Timestamp:** 2025-04-26T06:00:00\n- **\u2026",
+    "manual_answer_preview": "{'transaction_id': 'TX-0007', 'user_id': 'USR-0103', 'timestamp': Timestamp('2025-04-26 06:00:00'), 'amount': 9037.58, '\u2026"
+  },
+  {
+    "id": 3,
+    "label": "Dataset summary statistics",
+    "manual_ms": 3.0,
+    "agent_ms": 1408.6,
+    "overhead_ms": 1405.6,
+    "agent_answer_preview": "Here's a summary of the fraud dataset:\n\n- **Total Transactions:** 1,000\n- **Flag Rate:** 15.0%\n- **Top Flag Type:** New \u2026",
+    "manual_answer_preview": "{'total': 1000, 'flagged': 150, 'flag_rate_pct': 15.0, 'avg_risk': np.float64(0.2819), 'top_flag': 'new_device'}\u2026"
+  },
+  {
+    "id": 4,
+    "label": "Explain anomaly for TX-0225",
+    "manual_ms": 1.5,
+    "agent_ms": 3170.9,
+    "overhead_ms": 3169.4,
+    "agent_answer_preview": "Transaction TX-0225 is considered suspicious due to several high-risk factors:\n\n- **Extreme Risk Score**: The transactio\u2026",
+    "manual_answer_preview": "Signals: ['mismatched_billing', 'high_amount', 'unusual_location'], risk=0.9898\u2026"
+  },
+  {
+    "id": 5,
+    "label": "Top countries by flagged transaction count",
+    "manual_ms": 1.1,
+    "agent_ms": 1875.4,
+    "overhead_ms": 1874.3,
+    "agent_answer_preview": "The top 5 countries with the most flagged transactions are:\n\n1. Brazil (BR) - 39 flagged transactions\n2. Russia (RU) - 3\u2026",
+    "manual_answer_preview": "{'BR': 39, 'RU': 37, 'CN': 30, 'UA': 22, 'NG': 22}\u2026"
+  }
+]
